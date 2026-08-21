@@ -1,0 +1,2156 @@
+customer_id,customer_name,line_revenue,client_segment
+VINET,Vins et alcools Chevalier,168.0,Regular
+VINET,Vins et alcools Chevalier,98.00000190734863,Regular
+VINET,Vins et alcools Chevalier,173.99999618530273,Regular
+TOMSP,Toms Spezialitäten,167.40000343322754,Regular
+TOMSP,Toms Spezialitäten,1696.0000610351562,Regular
+HANAR,Hanari Carnes,76.99999809265137,VIP
+HANAR,Hanari Carnes,1261.4000365495679,VIP
+HANAR,Hanari Carnes,214.199988770485,VIP
+VICTE,Victuailles en stock,95.75999557614327,Regular
+VICTE,Victuailles en stock,222.3000052616,Regular
+VICTE,Victuailles en stock,335.99998474121094,Regular
+SUPRD,Suprêmes délices,2462.4001140356063,VIP
+SUPRD,Suprêmes délices,47.4999999627471,VIP
+SUPRD,Suprêmes délices,1088.0000305175781,VIP
+HANAR,Hanari Carnes,200.0,VIP
+HANAR,Hanari Carnes,604.7999839782715,VIP
+HANAR,Hanari Carnes,640.0,VIP
+CHOPS,Chop-suey Chinese,45.89999846220017,Regular
+CHOPS,Chop-suey Chinese,342.72001121520987,Regular
+CHOPS,Chop-suey Chinese,168.0,Regular
+RICSU,Richter Supermarkt,303.99999618530273,Regular
+RICSU,Richter Supermarkt,486.49998664855957,Regular
+RICSU,Richter Supermarkt,379.9999952316284,Regular
+RICSU,Richter Supermarkt,1320.0,Regular
+WELLI,Wellington Importadora,393.0000114440918,Regular
+WELLI,Wellington Importadora,124.79999542236328,Regular
+HILAA,HILARION-Abastos,877.4999618530273,VIP
+HILAA,HILARION-Abastos,86.39999771118164,VIP
+HILAA,HILARION-Abastos,155.9999942779541,VIP
+ERNSH,Ernst Handel,607.999990105629,VIP
+ERNSH,Ernst Handel,883.9999967068434,VIP
+ERNSH,Ernst Handel,122.88000137329101,VIP
+CENTC,Centro comercial Moctezuma,80.0,Regular
+CENTC,Centro comercial Moctezuma,20.799999237060547,Regular
+OTTIK,Ottilies Käseladen,92.39999771118164,Regular
+OTTIK,Ottilies Käseladen,780.0000190734863,Regular
+OTTIK,Ottilies Käseladen,443.2500171661377,Regular
+OTTIK,Ottilies Käseladen,189.0,Regular
+QUEDE,Que Delícia,160.0,Regular
+QUEDE,Que Delícia,287.99999237060547,Regular
+RATTC,Rattlesnake Canyon Grocery,163.19999939203262,VIP
+RATTC,Rattlesnake Canyon Grocery,360.0,VIP
+RATTC,Rattlesnake Canyon Grocery,60.79999923706055,VIP
+ERNSH,Ernst Handel,625.4999828338623,VIP
+ERNSH,Ernst Handel,100.79999732971191,VIP
+ERNSH,Ernst Handel,931.5000343322754,VIP
+ERNSH,Ernst Handel,216.0,VIP
+FOLKO,Folk och fä HB,531.9999933242798,VIP
+FOLKO,Folk och fä HB,163.62499479949477,VIP
+BLONP,Blondesddsl père et fils,936.0000228881836,Regular
+BLONP,Blondesddsl père et fils,240.0,Regular
+WARTH,Wartian Herkku,346.55999537944797,Regular
+FRANK,Frankenversand,734.9999904632568,VIP
+FRANK,Frankenversand,2617.9999816417694,VIP
+FRANK,Frankenversand,183.5999938488007,VIP
+GROSR,GROSELLA-Restaurante,990.0,Regular
+GROSR,GROSELLA-Restaurante,111.19999694824219,Regular
+WHITC,White Clover Markets,113.99999991059303,VIP
+WHITC,White Clover Markets,528.1999850898981,VIP
+WARTH,Wartian Herkku,455.9999942779541,Regular
+WARTH,Wartian Herkku,919.9999809265137,Regular
+SPLIR,Split Rail Beer & Ale,48.0,Regular
+RATTC,Rattlesnake Canyon Grocery,388.8000183105469,VIP
+RATTC,Rattlesnake Canyon Grocery,400.0,VIP
+RATTC,Rattlesnake Canyon Grocery,667.1999816894531,VIP
+QUICK,QUICK-Stop,565.4399821615219,VIP
+QUICK,QUICK-Stop,142.4999998882413,VIP
+QUICK,QUICK-Stop,40.0,VIP
+QUICK,QUICK-Stop,837.8999884709716,VIP
+QUICK,QUICK-Stop,451.4399876868725,VIP
+VINET,Vins et alcools Chevalier,344.00001525878906,Regular
+VINET,Vins et alcools Chevalier,194.59999465942383,Regular
+MAGAA,Magazzini Alimentari Riuniti,41.03999888062477,Regular
+MAGAA,Magazzini Alimentari Riuniti,250.79999980330467,Regular
+TORTU,Tortuga Restaurante,371.9999885559082,Regular
+TORTU,Tortuga Restaurante,48.00000190734863,Regular
+MORGK,Morgenstern Gesundkost,728.0000305175781,Regular
+MORGK,Morgenstern Gesundkost,472.8000183105469,Regular
+BERGS,Berglunds snabbköp,248.0,VIP
+BERGS,Berglunds snabbköp,660.0,VIP
+BERGS,Berglunds snabbköp,280.79998779296875,VIP
+BERGS,Berglunds snabbköp,300.0,VIP
+LEHMS,Lehmanns Marktstand,351.00000858306885,Regular
+BERGS,Berglunds snabbköp,43.19999885559082,VIP
+BERGS,Berglunds snabbköp,384.00001525878906,VIP
+BERGS,Berglunds snabbköp,185.9999942779541,VIP
+ROMEY,Romero y tomillo,7.300000190734863,Regular
+ROMEY,Romero y tomillo,21.59999942779541,Regular
+ROMEY,Romero y tomillo,57.599998474121094,Regular
+ROMEY,Romero y tomillo,124.20000457763672,Regular
+ROMEY,Romero y tomillo,31.200000762939453,Regular
+LILAS,LILA-Supermercado,247.99999237060547,Regular
+LILAS,LILA-Supermercado,131.40000343322754,Regular
+LILAS,LILA-Supermercado,952.0000267028809,Regular
+LILAS,LILA-Supermercado,83.39999771118164,Regular
+LEHMS,Lehmanns Marktstand,394.8749828338623,Regular
+LEHMS,Lehmanns Marktstand,325.5,Regular
+LEHMS,Lehmanns Marktstand,408.0000114440918,Regular
+LEHMS,Lehmanns Marktstand,41.99999928474426,Regular
+QUICK,QUICK-Stop,518.3999843358994,VIP
+QUICK,QUICK-Stop,470.39999214410784,VIP
+QUICK,QUICK-Stop,754.5600191617011,VIP
+QUICK,QUICK-Stop,1439.9999618530273,VIP
+QUICK,QUICK-Stop,1576.0000610351562,VIP
+RICAR,Ricardo Adocicados,472.59998371601114,Regular
+RICAR,Ricardo Adocicados,223.99999618530273,Regular
+RICAR,Ricardo Adocicados,122.4000040054321,Regular
+REGGC,Reggiani Caseifici,53.10000077039003,Regular
+REGGC,Reggiani Caseifici,26.999999955296516,Regular
+BSBEV,B's Beverages,240.0,Regular
+BSBEV,B's Beverages,239.40000343322754,Regular
+COMMI,Comércio Mineiro,340.0,Regular
+COMMI,Comércio Mineiro,1485.0,Regular
+COMMI,Comércio Mineiro,240.0,Regular
+COMMI,Comércio Mineiro,103.99999618530273,Regular
+QUEDE,Que Delícia,86.40000329017639,Regular
+QUEDE,Que Delícia,334.7999994456768,Regular
+QUEDE,Que Delícia,76.32000262022018,Regular
+TRADH,Tradição Hipermercados,1296.0000610351562,Regular
+TORTU,Tortuga Restaurante,600.0,Regular
+TORTU,Tortuga Restaurante,35.999999046325684,Regular
+TORTU,Tortuga Restaurante,175.49999237060547,Regular
+TORTU,Tortuga Restaurante,37.19999885559082,Regular
+RATTC,Rattlesnake Canyon Grocery,259.1999931335449,VIP
+RATTC,Rattlesnake Canyon Grocery,468.0000114440918,VIP
+RATTC,Rattlesnake Canyon Grocery,551.9999885559082,VIP
+RATTC,Rattlesnake Canyon Grocery,571.2000160217285,VIP
+RATTC,Rattlesnake Canyon Grocery,37.19999885559082,VIP
+VINET,Vins et alcools Chevalier,121.5999984741211,Regular
+LILAS,LILA-Supermercado,201.59999084472656,Regular
+LILAS,LILA-Supermercado,416.9999885559082,Regular
+LILAS,LILA-Supermercado,431.9999885559082,Regular
+BLONP,Blondesddsl père et fils,863.9999771118164,Regular
+BLONP,Blondesddsl père et fils,555.9999847412109,Regular
+HUNGO,Hungry Owl All-Night Grocers,607.9999923706055,VIP
+HUNGO,Hungry Owl All-Night Grocers,455.9999942779541,VIP
+HUNGO,Hungry Owl All-Night Grocers,990.0,VIP
+HUNGO,Hungry Owl All-Night Grocers,591.0000228881836,VIP
+RICAR,Ricardo Adocicados,109.50000286102295,Regular
+RICAR,Ricardo Adocicados,240.0,Regular
+MAGAA,Magazzini Alimentari Riuniti,408.0000114440918,Regular
+MAGAA,Magazzini Alimentari Riuniti,200.0,Regular
+WANDK,Die Wandernde Kuh,146.99999809265137,Regular
+WANDK,Die Wandernde Kuh,607.9999923706055,Regular
+SUPRD,Suprêmes délices,1248.0000305175781,VIP
+SUPRD,Suprêmes délices,1019.2000427246094,VIP
+SUPRD,Suprêmes délices,441.59999084472656,VIP
+GODOS,Godos Cocina Típica,529.1999922573566,Regular
+GODOS,Godos Cocina Típica,453.5999786496163,Regular
+GODOS,Godos Cocina Típica,134.99999977648258,Regular
+TORTU,Tortuga Restaurante,480.0,Regular
+TORTU,Tortuga Restaurante,440.0,Regular
+TORTU,Tortuga Restaurante,34.400001525878906,Regular
+OLDWO,Old World Delicatessen,1124.9999981373549,Regular
+OLDWO,Old World Delicatessen,2227.4999963119626,Regular
+OLDWO,Old World Delicatessen,388.79998905658726,Regular
+ROMEY,Romero y tomillo,207.00000762939453,Regular
+ROMEY,Romero y tomillo,262.00000762939453,Regular
+ROMEY,Romero y tomillo,29.500000476837158,Regular
+LONEP,Lonesome Pine Restaurant,394.00001525878906,Regular
+LONEP,Lonesome Pine Restaurant,30.0,Regular
+ANATR,Ana Trujillo Emparedados y helados,28.799999237060547,Regular
+ANATR,Ana Trujillo Emparedados y helados,60.0,Regular
+HUNGO,Hungry Owl All-Night Grocers,352.00000762939453,VIP
+HUNGO,Hungry Owl All-Night Grocers,600.0,VIP
+HUNGO,Hungry Owl All-Night Grocers,22.399999618530273,VIP
+HUNGO,Hungry Owl All-Night Grocers,735.9999847412109,VIP
+HUNGO,Hungry Owl All-Night Grocers,51.60000228881836,VIP
+THEBI,The Big Cheese,138.99999618530273,Regular
+THEBI,The Big Cheese,197.00000762939453,Regular
+DUMON,Du monde entier,67.19999885559082,Regular
+DUMON,Du monde entier,201.59999465942383,Regular
+WANDK,Die Wandernde Kuh,145.60000610351562,Regular
+WANDK,Die Wandernde Kuh,883.1999816894531,Regular
+WANDK,Die Wandernde Kuh,524.0000152587891,Regular
+WANDK,Die Wandernde Kuh,61.99999809265137,Regular
+QUICK,QUICK-Stop,182.39999771118164,VIP
+RATTC,Rattlesnake Canyon Grocery,921.6000122070312,VIP
+RATTC,Rattlesnake Canyon Grocery,286.20000982582565,VIP
+RATTC,Rattlesnake Canyon Grocery,886.500032864511,VIP
+ISLAT,Island Trading,156.7999973297119,Regular
+ISLAT,Island Trading,360.0,Regular
+RATTC,Rattlesnake Canyon Grocery,76.99999809265137,VIP
+RATTC,Rattlesnake Canyon Grocery,2758.0001068115234,VIP
+LONEP,Lonesome Pine Restaurant,287.99999237060547,Regular
+ISLAT,Island Trading,153.99999618530273,Regular
+ISLAT,Island Trading,86.39999771118164,Regular
+TORTU,Tortuga Restaurante,249.60000610351562,Regular
+TORTU,Tortuga Restaurante,509.6000213623047,Regular
+TORTU,Tortuga Restaurante,431.9999885559082,Regular
+WARTH,Wartian Herkku,516.0000228881836,Regular
+ISLAT,Island Trading,143.99999618530273,Regular
+PERIC,Pericles Comidas clásicas,111.99999809265137,Regular
+KOENE,Königlich Essen,61.99999809265137,VIP
+KOENE,Königlich Essen,44.79999923706055,VIP
+KOENE,Königlich Essen,57.599998474121094,VIP
+SAVEA,Save-a-lot Markets,248.11499145090585,VIP
+SAVEA,Save-a-lot Markets,856.7999712944032,VIP
+SAVEA,Save-a-lot Markets,288.0000114440918,VIP
+SAVEA,Save-a-lot Markets,1495.9999895095825,VIP
+SAVEA,Save-a-lot Markets,2386.799879503251,VIP
+KOENE,Königlich Essen,120.0,VIP
+KOENE,Königlich Essen,57.60000228881836,VIP
+KOENE,Königlich Essen,167.40000343322754,VIP
+KOENE,Königlich Essen,40.0,VIP
+KOENE,Königlich Essen,1111.9999694824219,VIP
+BOLID,Bólido Comidas preparadas,422.40000915527344,Regular
+BOLID,Bólido Comidas preparadas,249.60000610351562,Regular
+BOLID,Bólido Comidas preparadas,309.99999046325684,Regular
+FOLKO,Folk och fä HB,303.9999950528145,VIP
+FOLKO,Folk och fä HB,671.9999669790269,VIP
+FOLKO,Folk och fä HB,579.6000192031263,VIP
+FOLKO,Folk och fä HB,254.40000820755955,VIP
+FURIB,Furia Bacalhau e Frutos do Mar,396.0,Regular
+FURIB,Furia Bacalhau e Frutos do Mar,671.9999694824219,Regular
+FURIB,Furia Bacalhau e Frutos do Mar,100.0,Regular
+SPLIR,Split Rail Beer & Ale,69.35000175759197,Regular
+SPLIR,Split Rail Beer & Ale,157.32000567495822,Regular
+SPLIR,Split Rail Beer & Ale,4005.200054842234,Regular
+SPLIR,Split Rail Beer & Ale,346.55999537944797,Regular
+LILAS,LILA-Supermercado,1058.2499763667583,Regular
+LILAS,LILA-Supermercado,590.7499796450139,Regular
+BONAP,Bon app',88.50000143051147,VIP
+MEREP,Mère Paillarde,1599.9999940395355,VIP
+MEREP,Mère Paillarde,89.59999814033509,VIP
+MEREP,Mère Paillarde,97.27999841690064,VIP
+WARTH,Wartian Herkku,186.00000381469727,Regular
+WARTH,Wartian Herkku,71.99999988079071,Regular
+WARTH,Wartian Herkku,619.2000264406204,Regular
+VICTE,Victuailles en stock,44.79999923706055,Regular
+VICTE,Victuailles en stock,100.0,Regular
+HUNGO,Hungry Owl All-Night Grocers,85.11999861478806,VIP
+HUNGO,Hungry Owl All-Night Grocers,199.99999925494194,VIP
+HUNGO,Hungry Owl All-Night Grocers,122.88000137329101,VIP
+HUNGO,Hungry Owl All-Night Grocers,1628.1600525283811,VIP
+PRINI,Princesa Isabel Vinhos,285.1200057077408,Regular
+FRANK,Frankenversand,287.99999237060547,VIP
+FRANK,Frankenversand,597.5999908447266,VIP
+FRANK,Frankenversand,303.99999618530273,VIP
+FRANK,Frankenversand,582.3999786376953,VIP
+FRANK,Frankenversand,694.9999809265137,VIP
+OLDWO,Old World Delicatessen,624.0000152587891,Regular
+OLDWO,Old World Delicatessen,310.5000114440918,Regular
+MEREP,Mère Paillarde,176.00000381469727,VIP
+MEREP,Mère Paillarde,2074.8000491082666,VIP
+MEREP,Mère Paillarde,1103.2000427246094,VIP
+BONAP,Bon app',949.9999992549419,VIP
+BONAP,Bon app',87.7799977567792,VIP
+BONAP,Bon app',1398.3999699115752,VIP
+SIMOB,Simons bistro,16.0,Regular
+SIMOB,Simons bistro,336.59999763965607,Regular
+FRANK,Frankenversand,291.8399952507019,VIP
+FRANK,Frankenversand,447.99999833106995,VIP
+FRANK,Frankenversand,486.3999920845032,VIP
+FRANK,Frankenversand,614.400022125244,VIP
+LEHMS,Lehmanns Marktstand,1330.0000190734863,Regular
+LEHMS,Lehmanns Marktstand,37.99999997019768,Regular
+LEHMS,Lehmanns Marktstand,215.9999942779541,Regular
+WHITC,White Clover Markets,616.0000133514404,VIP
+WHITC,White Clover Markets,1680.0,VIP
+QUICK,QUICK-Stop,2240.0,VIP
+QUICK,QUICK-Stop,584.0000152587891,VIP
+QUICK,QUICK-Stop,100.79999828338623,VIP
+RATTC,Rattlesnake Canyon Grocery,1010.8800230455398,VIP
+RATTC,Rattlesnake Canyon Grocery,607.9999923706055,VIP
+FAMIA,Familia Arquibaldo,111.99999809265137,Regular
+FAMIA,Familia Arquibaldo,611.9999794960023,Regular
+FAMIA,Familia Arquibaldo,58.79999923706055,Regular
+FAMIA,Familia Arquibaldo,31.619998805522926,Regular
+WANDK,Die Wandernde Kuh,183.5999938488007,Regular
+WANDK,Die Wandernde Kuh,179.99999523162842,Regular
+SPLIR,Split Rail Beer & Ale,141.60000228881836,Regular
+LAMAI,La maison d'Asie,175.49999970942736,Regular
+LAMAI,La maison d'Asie,466.5599868679047,Regular
+ERNSH,Ernst Handel,4005.200054842234,VIP
+ERNSH,Ernst Handel,100.09999752044678,VIP
+ERNSH,Ernst Handel,1133.8249991107732,VIP
+ERNSH,Ernst Handel,159.59999262690545,VIP
+FURIB,Furia Bacalhau e Frutos do Mar,35.999999046325684,Regular
+FURIB,Furia Bacalhau e Frutos do Mar,100.30000091791152,Regular
+PICCO,Piccolo und mehr,161.27999207496646,VIP
+PICCO,Piccolo und mehr,8432.000090658665,VIP
+PERIC,Pericles Comidas clásicas,172.79999542236328,Regular
+PERIC,Pericles Comidas clásicas,396.0,Regular
+AROUT,Around the Horn,89.99999761581421,Regular
+AROUT,Around the Horn,390.00000953674316,Regular
+WANDK,Die Wandernde Kuh,300.0,Regular
+WANDK,Die Wandernde Kuh,230.40000915527344,Regular
+WANDK,Die Wandernde Kuh,575.9999847412109,Regular
+LILAS,LILA-Supermercado,595.1999794721604,Regular
+LILAS,LILA-Supermercado,398.3999938964844,Regular
+LILAS,LILA-Supermercado,174.08000423431395,Regular
+LAMAI,La maison d'Asie,34.199999067187306,Regular
+LAMAI,La maison d'Asie,106.39999810457229,Regular
+LAMAI,La maison d'Asie,288.79999614953994,Regular
+SEVES,Seven Seas Imports,739.4799791258574,Regular
+SEVES,Seven Seas Imports,664.9999994784594,Regular
+SEVES,Seven Seas Imports,2067.2000563621523,Regular
+BLONP,Blondesddsl père et fils,1092.0000457763672,Regular
+BLONP,Blondesddsl père et fils,3465.0,Regular
+BLONP,Blondesddsl père et fils,2108.000030517578,Regular
+BLONP,Blondesddsl père et fils,560.0,Regular
+BLONP,Blondesddsl père et fils,165.2000026702881,Regular
+QUICK,QUICK-Stop,699.839980301857,VIP
+QUICK,QUICK-Stop,1346.4000355362891,VIP
+BONAP,Bon app',559.9999904632568,VIP
+BONAP,Bon app',848.0000305175781,VIP
+BONAP,Bon app',141.60000228881836,VIP
+DRACD,Drachenblut Delikatessen,200.0,Regular
+DRACD,Drachenblut Delikatessen,74.39999771118164,Regular
+DRACD,Drachenblut Delikatessen,172.79999542236328,Regular
+EASTC,Eastern Connection,863.9999771118164,Regular
+EASTC,Eastern Connection,86.00000381469727,Regular
+ANTON,Antonio Moreno Taquería,403.1999816894531,Regular
+GALED,Galería del gastrónomo,83.99999618530273,Regular
+GALED,Galería del gastrónomo,51.99999809265137,Regular
+VAFFE,Vaffeljernet,403.1999931335449,Regular
+VAFFE,Vaffeljernet,106.20000171661377,Regular
+VAFFE,Vaffeljernet,251.9999885559082,Regular
+VAFFE,Vaffeljernet,72.79999732971191,Regular
+ERNSH,Ernst Handel,35.999999940395355,VIP
+ERNSH,Ernst Handel,425.8800171476602,VIP
+ERNSH,Ernst Handel,390.00000953674316,VIP
+ERNSH,Ernst Handel,837.9000106289983,VIP
+SPLIR,Split Rail Beer & Ale,1980.0,Regular
+SPLIR,Split Rail Beer & Ale,410.3999948501587,Regular
+CHOPS,Chop-suey Chinese,183.5999938488007,Regular
+CHOPS,Chop-suey Chinese,798.0000114440918,Regular
+CHOPS,Chop-suey Chinese,135.99999904632568,Regular
+LAMAI,La maison d'Asie,72.95999881267548,Regular
+QUEEN,Queen Cozinha,583.2000274658203,VIP
+QUEEN,Queen Cozinha,6324.000091552734,VIP
+QUEEN,Queen Cozinha,1428.0000400543213,VIP
+QUEEN,Queen Cozinha,875.6999759674072,VIP
+HUNGO,Hungry Owl All-Night Grocers,678.4000218868255,VIP
+HUNGO,Hungry Owl All-Night Grocers,688.0000279545783,VIP
+WOLZA,Wolski  Zajazd,300.0,Regular
+WOLZA,Wolski  Zajazd,159.0000057220459,Regular
+HUNGC,Hungry Coyote Import Store,279.0000057220459,Regular
+HUNGC,Hungry Coyote Import Store,59.000000953674316,Regular
+MEREP,Mère Paillarde,398.9999996870756,VIP
+SEVES,Seven Seas Imports,618.8000216007231,Regular
+SEVES,Seven Seas Imports,244.79999179840092,Regular
+FOLKO,Folk och fä HB,103.20000457763672,VIP
+QUEDE,Que Delícia,55.439998534917834,Regular
+QUEDE,Que Delícia,505.4399771904946,Regular
+QUEDE,Que Delícia,302.39998576641085,Regular
+HUNGO,Hungry Owl All-Night Grocers,335.34001180440185,VIP
+HUNGO,Hungry Owl All-Night Grocers,471.6000129520893,VIP
+HUNGO,Hungry Owl All-Night Grocers,146.8800038766861,VIP
+HUNGO,Hungry Owl All-Night Grocers,360.0,VIP
+LILAS,LILA-Supermercado,112.0,Regular
+ERNSH,Ernst Handel,544.0,VIP
+ERNSH,Ernst Handel,450.0,VIP
+ERNSH,Ernst Handel,1386.0,VIP
+ERNSH,Ernst Handel,120.0,VIP
+ERNSH,Ernst Handel,400.0,VIP
+AROUT,Around the Horn,96.00000381469727,Regular
+AROUT,Around the Horn,195.0,Regular
+AROUT,Around the Horn,607.9999923706055,Regular
+BERGS,Berglunds snabbköp,1814.4000854492188,VIP
+BERGS,Berglunds snabbköp,408.0000114440918,VIP
+SPLIR,Split Rail Beer & Ale,191.99999928474426,Regular
+SPLIR,Split Rail Beer & Ale,435.20001058578487,Regular
+SPLIR,Split Rail Beer & Ale,63.99999976158142,Regular
+FAMIA,Familia Arquibaldo,53.999998569488525,Regular
+FAMIA,Familia Arquibaldo,111.99999809265137,Regular
+SANTG,Santé Gourmet,53.999998569488525,Regular
+SANTG,Santé Gourmet,218.40000915527344,Regular
+SANTG,Santé Gourmet,528.0,Regular
+SANTG,Santé Gourmet,258.0000114440918,Regular
+SEVES,Seven Seas Imports,91.19999851584436,Regular
+SEVES,Seven Seas Imports,89.59999814033509,Regular
+SEVES,Seven Seas Imports,1048.0000305175781,Regular
+BOTTM,Bottom-Dollar Markets,396.79998779296875,Regular
+BOTTM,Bottom-Dollar Markets,288.0000114440918,Regular
+BOTTM,Bottom-Dollar Markets,788.0000305175781,Regular
+BOTTM,Bottom-Dollar Markets,360.0,Regular
+ERNSH,Ernst Handel,539.9999991059303,VIP
+ERNSH,Ernst Handel,518.399985408783,VIP
+ERNSH,Ernst Handel,432.0000171661377,VIP
+ERNSH,Ernst Handel,600.4799825263024,VIP
+DRACD,Drachenblut Delikatessen,86.40000343322754,Regular
+PICCO,Piccolo und mehr,1439.9999618530273,VIP
+SAVEA,Save-a-lot Markets,284.9999964237213,VIP
+SAVEA,Save-a-lot Markets,585.9000120162964,VIP
+SAVEA,Save-a-lot Markets,58.79999899864197,VIP
+SAVEA,Save-a-lot Markets,1307.2499799728394,VIP
+SAVEA,Save-a-lot Markets,320.0,VIP
+HUNGC,Hungry Coyote Import Store,48.00000190734863,Regular
+HUNGC,Hungry Coyote Import Store,394.00001525878906,Regular
+HILAA,HILARION-Abastos,241.92000921249388,VIP
+HILAA,HILARION-Abastos,1650.6000453323124,VIP
+HILAA,HILARION-Abastos,230.39999389648438,VIP
+FRANK,Frankenversand,287.99999237060547,VIP
+FRANK,Frankenversand,1032.0000457763672,VIP
+FRANK,Frankenversand,583.7999839782715,VIP
+PRINI,Princesa Isabel Vinhos,67.99999952316284,Regular
+PRINI,Princesa Isabel Vinhos,648.7200187969206,Regular
+SAVEA,Save-a-lot Markets,431.9999885559082,VIP
+SAVEA,Save-a-lot Markets,2073.600078964233,VIP
+VAFFE,Vaffeljernet,600.0,Regular
+VAFFE,Vaffeljernet,516.0000228881836,Regular
+VAFFE,Vaffeljernet,503.99998664855957,Regular
+VAFFE,Vaffeljernet,145.59999465942383,Regular
+EASTC,Eastern Connection,2079.0,Regular
+EASTC,Eastern Connection,503.99998664855957,Regular
+EASTC,Eastern Connection,480.0,Regular
+RATTC,Rattlesnake Canyon Grocery,372.60001373291016,VIP
+RATTC,Rattlesnake Canyon Grocery,2127.999973297119,VIP
+RATTC,Rattlesnake Canyon Grocery,335.99998474121094,VIP
+RATTC,Rattlesnake Canyon Grocery,1032.0000457763672,VIP
+ERNSH,Ernst Handel,431.9999885559082,VIP
+ERNSH,Ernst Handel,2281.499900817871,VIP
+ERNSH,Ernst Handel,248.11499145090585,VIP
+ERNSH,Ernst Handel,606.8999843955041,VIP
+MAGAA,Magazzini Alimentari Riuniti,709.6499885715544,Regular
+MAGAA,Magazzini Alimentari Riuniti,425.59999241828916,Regular
+MAGAA,Magazzini Alimentari Riuniti,455.99999964237213,Regular
+LINOD,LINO-Delicateses,400.0,Regular
+QUEEN,Queen Cozinha,143.99999618530273,VIP
+QUEEN,Queen Cozinha,215.99999964237213,VIP
+QUEEN,Queen Cozinha,1375.9200554001332,VIP
+QUEEN,Queen Cozinha,68.39999902844428,VIP
+QUEEN,Queen Cozinha,26.459999612867833,VIP
+OTTIK,Ottilies Käseladen,503.9999771118164,Regular
+OTTIK,Ottilies Käseladen,431.9999885559082,Regular
+OTTIK,Ottilies Käseladen,258.0000114440918,Regular
+FOLIG,Folies gourmandes,207.99999237060547,Regular
+FOLIG,Folies gourmandes,35.40000057220459,Regular
+FOLIG,Folies gourmandes,1379.0000534057617,Regular
+OCEAN,Océano Atlántico Ltda.,223.20000457763672,Regular
+OCEAN,Océano Atlántico Ltda.,96.0,Regular
+BOTTM,Bottom-Dollar Markets,98.0,Regular
+BOTTM,Bottom-Dollar Markets,704.0,Regular
+BOTTM,Bottom-Dollar Markets,153.99999561160803,Regular
+BOTTM,Bottom-Dollar Markets,495.999998152256,Regular
+BOTTM,Bottom-Dollar Markets,316.79999881982803,Regular
+WARTH,Wartian Herkku,334.80000631213187,Regular
+LAMAI,La maison d'Asie,345.59999084472656,Regular
+LAMAI,La maison d'Asie,1576.0000610351562,Regular
+LAMAI,La maison d'Asie,201.59999465942383,Regular
+FAMIA,Familia Arquibaldo,124.83000316366554,Regular
+FAMIA,Familia Arquibaldo,100.0,Regular
+HUNGC,Hungry Coyote Import Store,62.400001525878906,Regular
+HUNGC,Hungry Coyote Import Store,40.0,Regular
+WARTH,Wartian Herkku,146.00000381469727,Regular
+WARTH,Wartian Herkku,262.00000762939453,Regular
+WARTH,Wartian Herkku,312.00000762939453,Regular
+SIMOB,Simons bistro,10540.00015258789,Regular
+SIMOB,Simons bistro,14.40000057220459,Regular
+SIMOB,Simons bistro,270.0,Regular
+SIMOB,Simons bistro,363.99998664855957,Regular
+QUICK,QUICK-Stop,911.9999885559082,VIP
+QUICK,QUICK-Stop,417.99999475479126,VIP
+QUICK,QUICK-Stop,364.79998779296875,VIP
+QUICK,QUICK-Stop,120.0,VIP
+RICSU,Richter Supermarkt,1550.400042271614,Regular
+RICSU,Richter Supermarkt,547.1999850749969,Regular
+WELLI,Wellington Importadora,1396.7999702215195,Regular
+WELLI,Wellington Importadora,8.640000329017639,Regular
+WELLI,Wellington Importadora,86.39999985694885,Regular
+WELLI,Wellington Importadora,215.99999964237213,Regular
+QUEDE,Que Delícia,24.820000474452968,Regular
+QUEDE,Que Delícia,746.9999885559082,Regular
+QUEDE,Que Delícia,334.0500073850154,Regular
+QUEDE,Que Delícia,88.39999613761904,Regular
+FRANS,Franchi S.p.A.,49.79999923706055,Regular
+GOURL,Gourmet Lanchonetes,140.0,Regular
+GOURL,Gourmet Lanchonetes,880.0,Regular
+MEREP,Mère Paillarde,691.1999791145325,VIP
+MEREP,Mère Paillarde,8263.360088845491,VIP
+MEREP,Mère Paillarde,239.99999910593033,VIP
+LAMAI,La maison d'Asie,144.0000057220459,Regular
+LAMAI,La maison d'Asie,215.9999942779541,Regular
+GALED,Galería del gastrónomo,151.99999809265137,Regular
+GALED,Galería del gastrónomo,186.2000026702881,Regular
+PICCO,Piccolo und mehr,651.0000133514404,VIP
+REGGC,Reggiani Caseifici,192.00000762939453,Regular
+HUNGO,Hungry Owl All-Night Grocers,520.0,VIP
+HUNGO,Hungry Owl All-Night Grocers,921.3749599456787,VIP
+ERNSH,Ernst Handel,1123.2000232815742,VIP
+ERNSH,Ernst Handel,400.0,VIP
+ERNSH,Ernst Handel,911.9999885559082,VIP
+ERNSH,Ernst Handel,2463.9999908208847,VIP
+BOTTM,Bottom-Dollar Markets,1170.0000286102295,Regular
+BOTTM,Bottom-Dollar Markets,551.2499928474426,Regular
+BOTTM,Bottom-Dollar Markets,170.9999978542328,Regular
+SPLIR,Split Rail Beer & Ale,248.99999618530273,Regular
+SPLIR,Split Rail Beer & Ale,236.00000381469727,Regular
+PRINI,Princesa Isabel Vinhos,851.1999893188477,Regular
+FOLKO,Folk och fä HB,100.79999542236328,VIP
+FOLKO,Folk och fä HB,220.31999261856083,VIP
+CONSH,Consolidated Holdings,151.99999809265137,Regular
+CONSH,Consolidated Holdings,201.59999084472656,Regular
+CONSH,Consolidated Holdings,277.99999237060547,Regular
+BLONP,Blondesddsl père et fils,48.00000190734863,Regular
+BLONP,Blondesddsl père et fils,1094.3999844551086,Regular
+BLONP,Blondesddsl père et fils,718.2000091105699,Regular
+BLONP,Blondesddsl père et fils,133.91999565839768,Regular
+WARTH,Wartian Herkku,393.0000114440918,Regular
+TOMSP,Toms Spezialitäten,87.60000196248292,Regular
+TOMSP,Toms Spezialitäten,179.19999628067018,Regular
+TOMSP,Toms Spezialitäten,187.20000388026236,Regular
+MEREP,Mère Paillarde,455.9999942779541,VIP
+MEREP,Mère Paillarde,222.39999389648438,VIP
+MEREP,Mère Paillarde,159.60000228881836,VIP
+MEREP,Mère Paillarde,240.0,VIP
+SAVEA,Save-a-lot Markets,581.3999886274338,VIP
+SAVEA,Save-a-lot Markets,578.9349800521136,VIP
+SAVEA,Save-a-lot Markets,2019.5999858379364,VIP
+SAVEA,Save-a-lot Markets,1744.1999294042591,VIP
+OLDWO,Old World Delicatessen,1754.9999237060547,Regular
+ERNSH,Ernst Handel,503.9999771118164,VIP
+ERNSH,Ernst Handel,472.00000762939453,VIP
+ERNSH,Ernst Handel,816.0000228881836,VIP
+REGGC,Reggiani Caseifici,80.63999603748323,Regular
+REGGC,Reggiani Caseifici,436.8000183105469,Regular
+BERGS,Berglunds snabbköp,312.00000762939453,VIP
+BERGS,Berglunds snabbköp,373.4999942779541,VIP
+BERGS,Berglunds snabbköp,115.19999694824219,VIP
+BERGS,Berglunds snabbköp,230.9999942779541,VIP
+BERGS,Berglunds snabbköp,86.39999771118164,VIP
+BERGS,Berglunds snabbköp,88.50000143051147,VIP
+TOMSP,Toms Spezialitäten,78.84000192940235,Regular
+TOMSP,Toms Spezialitäten,64.79999817609787,Regular
+TOMSP,Toms Spezialitäten,26.999999955296516,Regular
+TOMSP,Toms Spezialitäten,75.59999858736992,Regular
+RICAR,Ricardo Adocicados,292.00000762939453,Regular
+RICAR,Ricardo Adocicados,587.9999732971191,Regular
+RICAR,Ricardo Adocicados,34.400001525878906,Regular
+RANCH,Rancho grande,149.39999771118164,Regular
+RANCH,Rancho grande,293.99999618530273,Regular
+BLONP,Blondesddsl père et fils,347.19998931884766,Regular
+BLONP,Blondesddsl père et fils,111.99999809265137,Regular
+BLONP,Blondesddsl père et fils,1379.0000534057617,Regular
+VICTE,Victuailles en stock,396.7999863147736,Regular
+VICTE,Victuailles en stock,28.32000035226345,Regular
+QUICK,QUICK-Stop,2073.600078964233,VIP
+QUICK,QUICK-Stop,837.9000106289983,VIP
+QUICK,QUICK-Stop,423.3599800729752,VIP
+QUICK,QUICK-Stop,514.7999802649022,VIP
+SAVEA,Save-a-lot Markets,546.0000228881836,VIP
+SAVEA,Save-a-lot Markets,1472.49999884516,VIP
+AROUT,Around the Horn,137.6999971970916,Regular
+AROUT,Around the Horn,269.99999955296516,Regular
+LAMAI,La maison d'Asie,222.39999306797984,Regular
+LAMAI,La maison d'Asie,31.99999988079071,Regular
+LAMAI,La maison d'Asie,76.8000027656555,Regular
+WARTH,Wartian Herkku,287.99999237060547,Regular
+WARTH,Wartian Herkku,1310.0000381469727,Regular
+WARTH,Wartian Herkku,569.9999809265137,Regular
+WARTH,Wartian Herkku,516.0000228881836,Regular
+KOENE,Königlich Essen,271.99999809265137,VIP
+KOENE,Königlich Essen,285.59999799728394,VIP
+KOENE,Königlich Essen,1584.0,VIP
+SUPRD,Suprêmes délices,746.9999885559082,VIP
+SUPRD,Suprêmes délices,1092.0000457763672,VIP
+SUPRD,Suprêmes délices,735.9999847412109,VIP
+SUPRD,Suprêmes délices,455.9999942779541,VIP
+SUPRD,Suprêmes délices,860.0000381469727,VIP
+VICTE,Victuailles en stock,364.7999997138977,Regular
+VICTE,Victuailles en stock,182.40000710487365,Regular
+VICTE,Victuailles en stock,1111.9999694824219,Regular
+FOLKO,Folk och fä HB,157.5,VIP
+FOLKO,Folk och fä HB,18.59999942779541,VIP
+LILAS,LILA-Supermercado,240.0,Regular
+LILAS,LILA-Supermercado,434.7000160217285,Regular
+LILAS,LILA-Supermercado,864.0000343322754,Regular
+CONSH,Consolidated Holdings,4.800000190734863,Regular
+CONSH,Consolidated Holdings,151.19999599456787,Regular
+SUPRD,Suprêmes délices,153.30000400543213,VIP
+SUPRD,Suprêmes délices,559.9999904632568,VIP
+FURIB,Furia Bacalhau e Frutos do Mar,225.28000404357908,Regular
+FURIB,Furia Bacalhau e Frutos do Mar,110.39999771118164,Regular
+FURIB,Furia Bacalhau e Frutos do Mar,729.5999881267549,Regular
+FURIB,Furia Bacalhau e Frutos do Mar,544.0000152587891,Regular
+VAFFE,Vaffeljernet,89.99999761581421,Regular
+VAFFE,Vaffeljernet,1603.799997344613,Regular
+VAFFE,Vaffeljernet,293.99999618530273,Regular
+VAFFE,Vaffeljernet,205.19999708533288,Regular
+VAFFE,Vaffeljernet,325.0,Regular
+COMMI,Comércio Mineiro,167.99999237060547,Regular
+COMMI,Comércio Mineiro,48.00000190734863,Regular
+MAGAA,Magazzini Alimentari Riuniti,100.79999732971191,Regular
+MAGAA,Magazzini Alimentari Riuniti,134.39999771118164,Regular
+KOENE,Königlich Essen,165.60000610351562,VIP
+KOENE,Königlich Essen,551.9999885559082,VIP
+WHITC,White Clover Markets,516.7999898910523,VIP
+WHITC,White Clover Markets,413.52498575150975,VIP
+WHITC,White Clover Markets,26.3499998152256,VIP
+BONAP,Bon app',1500.0,VIP
+BONAP,Bon app',107.99999713897705,VIP
+BONAP,Bon app',212.8000030517578,VIP
+BSBEV,B's Beverages,720.0,Regular
+BSBEV,B's Beverages,607.9999923706055,Regular
+SEVES,Seven Seas Imports,273.59999253749845,Regular
+SEVES,Seven Seas Imports,763.2000274658203,Regular
+ISLAT,Island Trading,24.0,Regular
+ISLAT,Island Trading,206.40000915527344,Regular
+PERIC,Pericles Comidas clásicas,223.20000457763672,Regular
+PERIC,Pericles Comidas clásicas,655.2000274658203,Regular
+PERIC,Pericles Comidas clásicas,308.69999599456787,Regular
+PERIC,Pericles Comidas clásicas,61.99999809265137,Regular
+SUPRD,Suprêmes délices,297.49999791383743,VIP
+SUPRD,Suprêmes délices,693.6000145912169,VIP
+SUPRD,Suprêmes délices,514.0799827766419,VIP
+HILAA,HILARION-Abastos,36.48000142097473,VIP
+HILAA,HILARION-Abastos,144.0,VIP
+PRINI,Princesa Isabel Vinhos,215.9999942779541,Regular
+PRINI,Princesa Isabel Vinhos,126.0,Regular
+PRINI,Princesa Isabel Vinhos,215.9999942779541,Regular
+VICTE,Victuailles en stock,471.1999851346016,Regular
+RATTC,Rattlesnake Canyon Grocery,6324.000091552734,VIP
+RATTC,Rattlesnake Canyon Grocery,733.6000213623047,VIP
+RATTC,Rattlesnake Canyon Grocery,2640.0,VIP
+RATTC,Rattlesnake Canyon Grocery,798.0000114440918,VIP
+FOLIG,Folies gourmandes,227.99999713897705,Regular
+FOLIG,Folies gourmandes,528.0,Regular
+RICAR,Ricardo Adocicados,384.0,Regular
+RICAR,Ricardo Adocicados,1088.0000305175781,Regular
+LAZYK,Lazy K Kountry Store,146.99999809265137,Regular
+WHITC,White Clover Markets,372.39999336600306,VIP
+WHITC,White Clover Markets,296.3999888956547,VIP
+BSBEV,B's Beverages,112.0,Regular
+BSBEV,B's Beverages,146.99999809265137,Regular
+BSBEV,B's Beverages,127.20000457763672,Regular
+LINOD,LINO-Delicateses,273.59999611377714,Regular
+LINOD,LINO-Delicateses,143.99999976158142,Regular
+LINOD,LINO-Delicateses,518.4000197410583,Regular
+LINOD,LINO-Delicateses,647.9999989271164,Regular
+HILAA,HILARION-Abastos,83.99999618530273,VIP
+HILAA,HILARION-Abastos,1060.0000381469727,VIP
+HILAA,HILARION-Abastos,128.0,VIP
+QUEEN,Queen Cozinha,36.500000953674316,VIP
+QUEEN,Queen Cozinha,746.9999885559082,VIP
+QUEEN,Queen Cozinha,106.20000171661377,VIP
+FRANK,Frankenversand,1320.0,VIP
+FRANK,Frankenversand,191.99999928474426,VIP
+PICCO,Piccolo und mehr,188.99999141693115,VIP
+PICCO,Piccolo und mehr,250.19999313354492,VIP
+HILAA,HILARION-Abastos,2640.0,VIP
+HILAA,HILARION-Abastos,300.0,VIP
+HILAA,HILARION-Abastos,223.19999313354492,VIP
+FURIB,Furia Bacalhau e Frutos do Mar,197.624998614192,Regular
+FURIB,Furia Bacalhau e Frutos do Mar,61.87999729633333,Regular
+BOTTM,Bottom-Dollar Markets,638.3999886274338,Regular
+BOTTM,Bottom-Dollar Markets,212.79999620914458,Regular
+LAMAI,La maison d'Asie,226.79998932480814,Regular
+LAMAI,La maison d'Asie,122.40000323057174,Regular
+LAMAI,La maison d'Asie,259.1999927043915,Regular
+COMMI,Comércio Mineiro,911.9999885559082,Regular
+LAUGB,Laughing Bacchus Wine Cellars,71.99999809265137,Regular
+LAUGB,Laughing Bacchus Wine Cellars,153.99999618530273,Regular
+LAUGB,Laughing Bacchus Wine Cellars,51.99999809265137,Regular
+TRADH,Tradição Hipermercados,189.9999998509884,Regular
+LEHMS,Lehmanns Marktstand,425.5999946594238,Regular
+LEHMS,Lehmanns Marktstand,694.9999809265137,Regular
+LEHMS,Lehmanns Marktstand,259.99999046325684,Regular
+HILAA,HILARION-Abastos,63.0,VIP
+HILAA,HILARION-Abastos,91.99999809265137,VIP
+HILAA,HILARION-Abastos,420.0,VIP
+LILAS,LILA-Supermercado,911.9999694824219,Regular
+LILAS,LILA-Supermercado,500.0,Regular
+LAMAI,La maison d'Asie,176.6999998614192,Regular
+LAMAI,La maison d'Asie,346.55998813152314,Regular
+BLAUS,Blauer See Delikatessen,148.99999618530273,Regular
+PERIC,Pericles Comidas clásicas,199.5,Regular
+PERIC,Pericles Comidas clásicas,196.79999542236328,Regular
+PERIC,Pericles Comidas clásicas,420.0,Regular
+HUNGO,Hungry Owl All-Night Grocers,1627.5,VIP
+HUNGO,Hungry Owl All-Night Grocers,420.99998474121094,VIP
+WHITC,White Clover Markets,228.0,VIP
+WHITC,White Clover Markets,120.0,VIP
+WHITC,White Clover Markets,327.99999237060547,VIP
+WHITC,White Clover Markets,712.5,VIP
+MEREP,Mère Paillarde,147.89999771118164,VIP
+KOENE,Königlich Essen,226.79999962449074,VIP
+KOENE,Königlich Essen,188.99999968707561,VIP
+ANTON,Antonio Moreno Taquería,586.4999958872795,Regular
+ANTON,Antonio Moreno Taquería,162.56249886006117,Regular
+OTTIK,Ottilies Käseladen,60.0,Regular
+OTTIK,Ottilies Käseladen,180.0,Regular
+BLAUS,Blauer See Delikatessen,136.79999542236328,Regular
+SAVEA,Save-a-lot Markets,4456.440032958984,VIP
+SAVEA,Save-a-lot Markets,251.0999995842576,VIP
+BONAP,Bon app',934.9999934434891,VIP
+BONAP,Bon app',1274.9999910593033,VIP
+BONAP,Bon app',339.9999976158142,VIP
+FAMIA,Familia Arquibaldo,38.2499997317791,Regular
+FAMIA,Familia Arquibaldo,91.79999935626984,Regular
+FAMIA,Familia Arquibaldo,48.449999660253525,Regular
+FAMIA,Familia Arquibaldo,346.7999975681305,Regular
+WANDK,Die Wandernde Kuh,319.9999988079071,Regular
+WANDK,Die Wandernde Kuh,1279.9999952316284,Regular
+WANDK,Die Wandernde Kuh,341.9999987259507,Regular
+ERNSH,Ernst Handel,3159.0,VIP
+ERNSH,Ernst Handel,1595.9999465942383,VIP
+ERNSH,Ernst Handel,2660.0,VIP
+ERNSH,Ernst Handel,820.9499702453613,VIP
+ERNSH,Ernst Handel,387.5,VIP
+QUICK,QUICK-Stop,1319.1999907493591,VIP
+QUICK,QUICK-Stop,872.5000381469727,VIP
+QUICK,QUICK-Stop,5268.000183105469,VIP
+QUICK,QUICK-Stop,33.99999976158142,VIP
+QUICK,QUICK-Stop,2427.5999829769135,VIP
+HUNGO,Hungry Owl All-Night Grocers,1406.2499976716936,VIP
+HUNGO,Hungry Owl All-Night Grocers,694.7999713838101,VIP
+HUNGO,Hungry Owl All-Night Grocers,280.0,VIP
+NORTS,North/South,42.0,Regular
+NORTS,North/South,220.0,Regular
+NORTS,North/South,90.0,Regular
+TORTU,Tortuga Restaurante,22.5,Regular
+TORTU,Tortuga Restaurante,3952.5,Regular
+TORTU,Tortuga Restaurante,175.05000686645508,Regular
+CHOPS,Chop-suey Chinese,471.1999996304512,Regular
+CHOPS,Chop-suey Chinese,1520.0,Regular
+CHOPS,Chop-suey Chinese,322.99999974668026,Regular
+SANTG,Santé Gourmet,36.0,Regular
+SANTG,Santé Gourmet,163.99999618530273,Regular
+CACTU,Cactus Comidas para llevar,54.0,Regular
+CACTU,Cactus Comidas para llevar,96.49999618530273,Regular
+CACTU,Cactus Comidas para llevar,75.0,Regular
+LEHMS,Lehmanns Marktstand,575.9999978542328,Regular
+LEHMS,Lehmanns Marktstand,960.0,Regular
+LEHMS,Lehmanns Marktstand,414.2399886912108,Regular
+LEHMS,Lehmanns Marktstand,367.99999099969864,Regular
+SEVES,Seven Seas Imports,877.4999985471368,Regular
+SEVES,Seven Seas Imports,1093.499998189509,Regular
+SEVES,Seven Seas Imports,421.19999930262566,Regular
+SEVES,Seven Seas Imports,52.10999785378576,Regular
+BERGS,Berglunds snabbköp,62.0,VIP
+BERGS,Berglunds snabbköp,258.8999938964844,VIP
+BERGS,Berglunds snabbköp,2760.0,VIP
+BERGS,Berglunds snabbköp,111.74999713897705,VIP
+BONAP,Bon app',570.0,VIP
+BONAP,Bon app',248.39999443888667,VIP
+WARTH,Wartian Herkku,122.39999914169312,Regular
+WARTH,Wartian Herkku,60.0,Regular
+WARTH,Wartian Herkku,968.9999932050705,Regular
+QUICK,QUICK-Stop,989.9999983608723,VIP
+QUICK,QUICK-Stop,512.9999991506338,VIP
+GREAL,Great Lakes Food Market,63.0,Regular
+GREAL,Great Lakes Food Market,15.999999940395355,Regular
+GREAL,Great Lakes Food Market,313.1999931335449,Regular
+MAISD,Maison Dewey,336.0,Regular
+MAISD,Maison Dewey,250.0,Regular
+MAISD,Maison Dewey,360.0,Regular
+PICCO,Piccolo und mehr,1560.0,VIP
+PICCO,Piccolo und mehr,1150.0,VIP
+PICCO,Piccolo und mehr,570.0,VIP
+PICCO,Piccolo und mehr,900.0,VIP
+OCEAN,Océano Atlántico Ltda.,110.0,Regular
+EASTC,Eastern Connection,388.34999084472656,Regular
+EASTC,Eastern Connection,408.0,Regular
+FOLKO,Folk och fä HB,1044.9999991804361,VIP
+FOLKO,Folk och fä HB,835.1999816894531,VIP
+FOLKO,Folk och fä HB,341.9999997317791,VIP
+LEHMS,Lehmanns Marktstand,258.8999938964844,Regular
+LEHMS,Lehmanns Marktstand,147.19999639987947,Regular
+LEHMS,Lehmanns Marktstand,59.5999982520938,Regular
+ANTON,Antonio Moreno Taquería,944.9999984353781,Regular
+ANTON,Antonio Moreno Taquería,165.5999962925911,Regular
+ANTON,Antonio Moreno Taquería,87.74999985471368,Regular
+ANTON,Antonio Moreno Taquería,742.4999987706542,Regular
+LEHMS,Lehmanns Marktstand,427.5,Regular
+LEHMS,Lehmanns Marktstand,250.0,Regular
+LEHMS,Lehmanns Marktstand,75.0,Regular
+LEHMS,Lehmanns Marktstand,892.5,Regular
+RICSU,Richter Supermarkt,375.0,Regular
+RICSU,Richter Supermarkt,318.0,Regular
+RICSU,Richter Supermarkt,265.0,Regular
+RICSU,Richter Supermarkt,730.7999839782715,Regular
+RICSU,Richter Supermarkt,135.0,Regular
+BSBEV,B's Beverages,105.0,Regular
+BSBEV,B's Beverages,34.79999923706055,Regular
+BSBEV,B's Beverages,48.0,Regular
+BSBEV,B's Beverages,150.0,Regular
+BSBEV,B's Beverages,37.5,Regular
+BSBEV,B's Beverages,120.0,Regular
+QUICK,QUICK-Stop,600.0,VIP
+QUICK,QUICK-Stop,1249.1999816894531,VIP
+QUICK,QUICK-Stop,7905.0,VIP
+QUICK,QUICK-Stop,437.5,VIP
+HANAR,Hanari Carnes,141.7499997653067,VIP
+HANAR,Hanari Carnes,948.5999984294176,VIP
+HANAR,Hanari Carnes,682.0199741515518,VIP
+HANAR,Hanari Carnes,174.14999971166253,VIP
+KOENE,Königlich Essen,299.2499997653067,VIP
+KOENE,Königlich Essen,169.85999551802874,VIP
+LILAS,LILA-Supermercado,968.9999932050705,Regular
+LILAS,LILA-Supermercado,535.4999962449074,Regular
+LONEP,Lonesome Pine Restaurant,319.19998931884766,Regular
+LONEP,Lonesome Pine Restaurant,98.0,Regular
+LAZYK,Lazy K Kountry Store,210.0,Regular
+VICTE,Victuailles en stock,300.0,Regular
+VICTE,Victuailles en stock,540.0,Regular
+VICTE,Victuailles en stock,1971.9999694824219,Regular
+SEVES,Seven Seas Imports,652.7999954223633,Regular
+SEVES,Seven Seas Imports,1140.0,Regular
+TOMSP,Toms Spezialitäten,105.0,Regular
+TOMSP,Toms Spezialitäten,135.09999465942383,Regular
+QUICK,QUICK-Stop,584.3749959021807,VIP
+QUICK,QUICK-Stop,807.4999943375587,VIP
+QUICK,QUICK-Stop,2162.3999848365784,VIP
+GODOS,Godos Cocina Típica,280.79999953508377,Regular
+GODOS,Godos Cocina Típica,91.99999809265137,Regular
+GODOS,Godos Cocina Típica,53.99999991059303,Regular
+GODOS,Godos Cocina Típica,256.4999995753169,Regular
+FURIB,Furia Bacalhau e Frutos do Mar,593.300021779537,Regular
+FURIB,Furia Bacalhau e Frutos do Mar,305.9999978542328,Regular
+FURIB,Furia Bacalhau e Frutos do Mar,778.0000305175781,Regular
+HILAA,HILARION-Abastos,648.0,VIP
+HILAA,HILARION-Abastos,232.5,VIP
+WARTH,Wartian Herkku,315.0,Regular
+WARTH,Wartian Herkku,244.30001068115234,Regular
+WARTH,Wartian Herkku,504.0,Regular
+WARTH,Wartian Herkku,375.0,Regular
+WARTH,Wartian Herkku,108.0,Regular
+OTTIK,Ottilies Käseladen,497.3250213537365,Regular
+OTTIK,Ottilies Käseladen,170.99999986588955,Regular
+OTTIK,Ottilies Käseladen,936.6999847695231,Regular
+OTTIK,Ottilies Käseladen,123.49999990314245,Regular
+SAVEA,Save-a-lot Markets,557.999997921288,VIP
+SAVEA,Save-a-lot Markets,257.5999936997891,VIP
+SAVEA,Save-a-lot Markets,64.79999975860119,VIP
+SAVEA,Save-a-lot Markets,847.9999968409538,VIP
+SAVEA,Save-a-lot Markets,1215.999995470047,VIP
+SIMOB,Simons bistro,835.1999816894531,Regular
+LEHMS,Lehmanns Marktstand,997.5,Regular
+LEHMS,Lehmanns Marktstand,155.0,Regular
+AROUT,Around the Horn,237.5,Regular
+AROUT,Around the Horn,1060.0,Regular
+AROUT,Around the Horn,210.0,Regular
+AROUT,Around the Horn,590.3999862670898,Regular
+AROUT,Around the Horn,45.0,Regular
+BLONP,Blondesddsl père et fils,110.0099955649674,Regular
+BLONP,Blondesddsl père et fils,410.3999996781349,Regular
+FRANK,Frankenversand,517.7999877929688,VIP
+FRANK,Frankenversand,554.6249914169312,VIP
+FOLKO,Folk och fä HB,194.50000762939453,VIP
+FOLKO,Folk och fä HB,2650.0,VIP
+REGGC,Reggiani Caseifici,44.999999925494194,Regular
+REGGC,Reggiani Caseifici,443.6999923989177,Regular
+RICAR,Ricardo Adocicados,475.0,Regular
+RICAR,Ricardo Adocicados,490.0,Regular
+RATTC,Rattlesnake Canyon Grocery,592.7999995350838,VIP
+RATTC,Rattlesnake Canyon Grocery,71.24999994412065,VIP
+RATTC,Rattlesnake Canyon Grocery,569.9999995529652,VIP
+MEREP,Mère Paillarde,101.24999983236194,VIP
+MEREP,Mère Paillarde,538.6499991081655,VIP
+BLONP,Blondesddsl père et fils,624.7499956190586,Regular
+BLONP,Blondesddsl père et fils,956.2499932944775,Regular
+BLONP,Blondesddsl père et fils,180.0,Regular
+HUNGO,Hungry Owl All-Night Grocers,599.9999977648258,VIP
+HUNGO,Hungry Owl All-Night Grocers,159.0,VIP
+HUNGO,Hungry Owl All-Night Grocers,1759.999993443489,VIP
+GALED,Galería del gastrónomo,155.0,Regular
+RATTC,Rattlesnake Canyon Grocery,349.9999986961484,VIP
+RATTC,Rattlesnake Canyon Grocery,540.0,VIP
+MEREP,Mère Paillarde,299.2499997653067,VIP
+MEREP,Mère Paillarde,2165.9999983012676,VIP
+ERNSH,Ernst Handel,217.3874984756112,VIP
+ERNSH,Ernst Handel,333.1999976634979,VIP
+BERGS,Berglunds snabbköp,188.46000792771576,VIP
+BERGS,Berglunds snabbköp,287.99999952316284,VIP
+BERGS,Berglunds snabbköp,919.9999809265137,VIP
+BERGS,Berglunds snabbköp,104.624999826774,VIP
+ANTON,Antonio Moreno Taquería,702.0,Regular
+ANTON,Antonio Moreno Taquería,560.0,Regular
+ANTON,Antonio Moreno Taquería,819.9999809265137,Regular
+TRAIH,Trail's Head Gourmet Provisioners,35.0,Regular
+TRAIH,Trail's Head Gourmet Provisioners,36.79999923706055,Regular
+TRAIH,Trail's Head Gourmet Provisioners,492.99999237060547,Regular
+TRAIH,Trail's Head Gourmet Provisioners,199.5,Regular
+MORGK,Morgenstern Gesundkost,660.0,Regular
+MORGK,Morgenstern Gesundkost,263.40000915527344,Regular
+MORGK,Morgenstern Gesundkost,1043.9999771118164,Regular
+MORGK,Morgenstern Gesundkost,180.0,Regular
+TORTU,Tortuga Restaurante,180.0,Regular
+TORTU,Tortuga Restaurante,250.0,Regular
+TORTU,Tortuga Restaurante,408.4500160217285,Regular
+TRAIH,Trail's Head Gourmet Provisioners,180.0,Regular
+TRAIH,Trail's Head Gourmet Provisioners,155.0,Regular
+TRAIH,Trail's Head Gourmet Provisioners,234.0,Regular
+BSBEV,B's Beverages,360.0,Regular
+BSBEV,B's Beverages,117.0,Regular
+LETSS,Let's Stop N Shop,155.0,Regular
+LETSS,Let's Stop N Shop,162.75,Regular
+OTTIK,Ottilies Käseladen,331.312499740161,Regular
+OTTIK,Ottilies Käseladen,82.50749667372554,Regular
+OTTIK,Ottilies Käseladen,599.9249777857215,Regular
+FAMIA,Familia Arquibaldo,309.99999884516,Regular
+BLAUS,Blauer See Delikatessen,78.0,Regular
+BLAUS,Blauer See Delikatessen,252.0,Regular
+WARTH,Wartian Herkku,1237.9000091552734,Regular
+WARTH,Wartian Herkku,693.599995136261,Regular
+WARTH,Wartian Herkku,305.9999978542328,Regular
+BLONP,Blondesddsl père et fils,593.7499995343387,Regular
+WELLI,Wellington Importadora,142.5,Regular
+REGGC,Reggiani Caseifici,23.799999833106995,Regular
+QUEDE,Que Delícia,187.37999725341797,Regular
+QUEDE,Que Delícia,360.0,Regular
+QUEDE,Que Delícia,260.0,Regular
+QUICK,QUICK-Stop,1999.9999925494194,VIP
+QUICK,QUICK-Stop,1119.9999958276749,VIP
+GREAL,Great Lakes Food Market,72.0,Regular
+MEREP,Mère Paillarde,360.0,VIP
+MEREP,Mère Paillarde,740.9999994188547,VIP
+VAFFE,Vaffeljernet,140.0,Regular
+VAFFE,Vaffeljernet,300.0,Regular
+VAFFE,Vaffeljernet,372.49999046325684,Regular
+LEHMS,Lehmanns Marktstand,368.12499971129,Regular
+LEHMS,Lehmanns Marktstand,148.34249770928176,Regular
+LEHMS,Lehmanns Marktstand,1360.799994930625,Regular
+LEHMS,Lehmanns Marktstand,575.9999978542328,Regular
+LEHMS,Lehmanns Marktstand,57.59999978542328,Regular
+OLDWO,Old World Delicatessen,168.0,Regular
+OLDWO,Old World Delicatessen,397.5,Regular
+ERNSH,Ernst Handel,405.0,VIP
+ERNSH,Ernst Handel,2565.0,VIP
+ERNSH,Ernst Handel,1755.0,VIP
+WHITC,White Clover Markets,151.99999943375587,VIP
+WHITC,White Clover Markets,842.8800261569022,VIP
+WHITC,White Clover Markets,185.999999307096,VIP
+PICCO,Piccolo und mehr,125.99999953061342,VIP
+PICCO,Piccolo und mehr,390.0,VIP
+PICCO,Piccolo und mehr,202.0799919229746,VIP
+RATTC,Rattlesnake Canyon Grocery,2195.0000762939453,VIP
+RATTC,Rattlesnake Canyon Grocery,193.5,VIP
+BSBEV,B's Beverages,492.99999237060547,Regular
+HUNGC,Hungry Coyote Import Store,29.799999237060547,Regular
+HUNGC,Hungry Coyote Import Store,450.0,Regular
+HILAA,HILARION-Abastos,360.0,VIP
+HILAA,HILARION-Abastos,1925.0,VIP
+VAFFE,Vaffeljernet,48.75,Regular
+SAVEA,Save-a-lot Markets,1008.0,VIP
+SAVEA,Save-a-lot Markets,474.99999962747097,VIP
+FURIB,Furia Bacalhau e Frutos do Mar,68.84999988600612,Regular
+FURIB,Furia Bacalhau e Frutos do Mar,161.9999997317791,Regular
+MEREP,Mère Paillarde,497.3250213537365,VIP
+MEREP,Mère Paillarde,1044.9999991804361,VIP
+MEREP,Mère Paillarde,2260.999998226762,VIP
+MEREP,Mère Paillarde,306.3749997597188,VIP
+TRADH,Tradição Hipermercados,351.9999986886978,Regular
+TRADH,Tradição Hipermercados,383.9999985694885,Regular
+TRADH,Tradição Hipermercados,394.3999924272299,Regular
+SAVEA,Save-a-lot Markets,1350.0,VIP
+SAVEA,Save-a-lot Markets,3900.0,VIP
+SAVEA,Save-a-lot Markets,35.0,VIP
+SAVEA,Save-a-lot Markets,772.7999839782715,VIP
+SAVEA,Save-a-lot Markets,417.59999084472656,VIP
+TOMSP,Toms Spezialitäten,1064.0,Regular
+DUMON,Du monde entier,54.0,Regular
+DUMON,Du monde entier,310.0,Regular
+DUMON,Du monde entier,60.0,Regular
+LAMAI,La maison d'Asie,299.25,Regular
+WOLZA,Wolski  Zajazd,108.0,Regular
+WOLZA,Wolski  Zajazd,190.0,Regular
+WOLZA,Wolski  Zajazd,510.0,Regular
+SAVEA,Save-a-lot Markets,2170.0,VIP
+SAVEA,Save-a-lot Markets,1045.0,VIP
+SAVEA,Save-a-lot Markets,360.0,VIP
+SAVEA,Save-a-lot Markets,1360.0,VIP
+SAVEA,Save-a-lot Markets,1440.0,VIP
+HILAA,HILARION-Abastos,43.199999928474426,VIP
+HILAA,HILARION-Abastos,310.0,VIP
+BLAUS,Blauer See Delikatessen,294.0,Regular
+BLAUS,Blauer See Delikatessen,80.0,Regular
+BLAUS,Blauer See Delikatessen,90.0,Regular
+WILMK,Wilman Kala,120.0,Regular
+GREAL,Great Lakes Food Market,3754.874997055158,Regular
+GREAL,Great Lakes Food Market,532.0,Regular
+GREAL,Great Lakes Food Market,213.74999983236194,Regular
+GREAL,Great Lakes Food Market,306.3749997597188,Regular
+GREAL,Great Lakes Food Market,1402.4999901652336,Regular
+MEREP,Mère Paillarde,1750.0,VIP
+MEREP,Mère Paillarde,760.0,VIP
+MEREP,Mère Paillarde,187.5,VIP
+MEREP,Mère Paillarde,420.0,VIP
+MEREP,Mère Paillarde,840.0,VIP
+LAUGB,Laughing Bacchus Wine Cellars,22.5,Regular
+LAUGB,Laughing Bacchus Wine Cellars,35.0,Regular
+ISLAT,Island Trading,45.999999046325684,Regular
+ISLAT,Island Trading,90.0,Regular
+ISLAT,Island Trading,300.0,Regular
+ISLAT,Island Trading,322.5,Regular
+RICAR,Ricardo Adocicados,380.0,Regular
+RICAR,Ricardo Adocicados,179.99999932944775,Regular
+FRANK,Frankenversand,488.25,VIP
+FRANK,Frankenversand,124.19999721944333,VIP
+FRANK,Frankenversand,224.99999962747097,VIP
+FRANK,Frankenversand,13.5,VIP
+FRANK,Frankenversand,485.9999991953373,VIP
+THECR,The Cracker Box,455.99998474121094,Regular
+THECR,The Cracker Box,742.7400054931641,Regular
+THECR,The Cracker Box,194.50000762939453,Regular
+ANATR,Ana Trujillo Emparedados y helados,69.75,Regular
+ANATR,Ana Trujillo Emparedados y helados,70.0,Regular
+ANATR,Ana Trujillo Emparedados y helados,340.0,Regular
+BERGS,Berglunds snabbköp,393.59999084472656,VIP
+BERGS,Berglunds snabbköp,680.0,VIP
+BERGS,Berglunds snabbköp,430.0,VIP
+SAVEA,Save-a-lot Markets,739.4999885559082,VIP
+SAVEA,Save-a-lot Markets,446.24999687075615,VIP
+BLONP,Blondesddsl père et fils,450.0,Regular
+GODOS,Godos Cocina Típica,2475.800018310547,Regular
+GODOS,Godos Cocina Típica,299.25,Regular
+KOENE,Königlich Essen,273.5999997854233,VIP
+KOENE,Königlich Essen,630.0,VIP
+LAMAI,La maison d'Asie,55.7999999076128,Regular
+WANDK,Die Wandernde Kuh,541.4999995753169,Regular
+WANDK,Die Wandernde Kuh,47.4999999627471,Regular
+ERNSH,Ernst Handel,1162.7999918460846,VIP
+ERNSH,Ernst Handel,66.29999953508377,VIP
+ERNSH,Ernst Handel,929.0924798664452,VIP
+ERNSH,Ernst Handel,3352.3999246120457,VIP
+FOLIG,Folies gourmandes,1050.0,Regular
+FOLIG,Folies gourmandes,3125.0,Regular
+FOLIG,Folies gourmandes,795.0,Regular
+FOLIG,Folies gourmandes,15.5,Regular
+MAGAA,Magazzini Alimentari Riuniti,197.99999967217445,Regular
+MAGAA,Magazzini Alimentari Riuniti,288.2250046726316,Regular
+MAGAA,Magazzini Alimentari Riuniti,840.0,Regular
+WARTH,Wartian Herkku,550.0,Regular
+WARTH,Wartian Herkku,79.5,Regular
+QUEEN,Queen Cozinha,210.0,VIP
+QUEEN,Queen Cozinha,385.93749969732016,VIP
+QUEEN,Queen Cozinha,2165.9999983012676,VIP
+LINOD,LINO-Delicateses,190.0,Regular
+LINOD,LINO-Delicateses,442.0499839782715,Regular
+LINOD,LINO-Delicateses,2087.999954223633,Regular
+SANTG,Santé Gourmet,500.0,Regular
+WANDK,Die Wandernde Kuh,540.0,Regular
+WANDK,Die Wandernde Kuh,168.75,Regular
+HILAA,HILARION-Abastos,950.0,VIP
+HILAA,HILARION-Abastos,1103.9999771118164,VIP
+SIMOB,Simons bistro,239.99999910593033,Regular
+SIMOB,Simons bistro,455.9999983012676,Regular
+ALFKI,Alfreds Futterkiste,512.9999828338623,Regular
+ALFKI,Alfreds Futterkiste,283.5,Regular
+ALFKI,Alfreds Futterkiste,18.0,Regular
+WELLI,Wellington Importadora,224.99999962747097,Regular
+WELLI,Wellington Importadora,920.0,Regular
+WELLI,Wellington Importadora,226.79999962449074,Regular
+HANAR,Hanari Carnes,1250.0,VIP
+HANAR,Hanari Carnes,285.0,VIP
+HUNGO,Hungry Owl All-Night Grocers,202.5,VIP
+HUNGO,Hungry Owl All-Night Grocers,418.5,VIP
+HUNGO,Hungry Owl All-Night Grocers,483.75,VIP
+HUNGO,Hungry Owl All-Night Grocers,341.25,VIP
+QUEDE,Que Delícia,275.9999942779541,Regular
+QUEDE,Que Delícia,360.0,Regular
+RICAR,Ricardo Adocicados,315.0,Regular
+RICAR,Ricardo Adocicados,57.37499959766865,Regular
+MAISD,Maison Dewey,911.9999694824219,Regular
+MAISD,Maison Dewey,521.9999885559082,Regular
+FAMIA,Familia Arquibaldo,776.6999816894531,Regular
+FAMIA,Familia Arquibaldo,778.9999812692404,Regular
+FAMIA,Familia Arquibaldo,223.4999942779541,Regular
+WANDK,Die Wandernde Kuh,82.79999828338623,Regular
+WANDK,Die Wandernde Kuh,315.0,Regular
+GOURL,Gourmet Lanchonetes,38.834999084472656,Regular
+GOURL,Gourmet Lanchonetes,280.0,Regular
+FRANK,Frankenversand,471.1500198192894,VIP
+FRANK,Frankenversand,611.999998986721,VIP
+BERGS,Berglunds snabbköp,237.59999960660934,VIP
+BERGS,Berglunds snabbköp,323.9999994635582,VIP
+BERGS,Berglunds snabbköp,40.22999890342355,VIP
+REGGC,Reggiani Caseifici,154.39999332129958,Regular
+GREAL,Great Lakes Food Market,62.7749998960644,Regular
+GREAL,Great Lakes Food Market,490.14001841455695,Regular
+GREAL,Great Lakes Food Market,51.29999991506338,Regular
+SAVEA,Save-a-lot Markets,775.0,VIP
+SAVEA,Save-a-lot Markets,231.59999084472656,VIP
+SAVEA,Save-a-lot Markets,540.0,VIP
+SAVEA,Save-a-lot Markets,95.0,VIP
+SAVEA,Save-a-lot Markets,1710.0,VIP
+SAVEA,Save-a-lot Markets,1020.0,VIP
+QUICK,QUICK-Stop,600.0,VIP
+QUICK,QUICK-Stop,1223.5999736726285,VIP
+QUICK,QUICK-Stop,1776.4999986067414,VIP
+QUICK,QUICK-Stop,864.4999993219972,VIP
+QUEEN,Queen Cozinha,237.49999981373549,VIP
+QUEEN,Queen Cozinha,419.5199909734726,VIP
+QUEEN,Queen Cozinha,569.9999995529652,VIP
+HUNGC,Hungry Coyote Import Store,1701.0,Regular
+HUNGO,Hungry Owl All-Night Grocers,43.19999983906746,VIP
+HUNGO,Hungry Owl All-Night Grocers,519.3999980650842,VIP
+LONEP,Lonesome Pine Restaurant,125.0,Regular
+BONAP,Bon app',524.3999887168408,VIP
+BONAP,Bon app',398.9999996870756,VIP
+BONAP,Bon app',1006.9999992102385,VIP
+FURIB,Furia Bacalhau e Frutos do Mar,632.3999955654144,Regular
+FURIB,Furia Bacalhau e Frutos do Mar,387.5999972820282,Regular
+FURIB,Furia Bacalhau e Frutos do Mar,268.3874883905054,Regular
+LONEP,Lonesome Pine Restaurant,1060.0,Regular
+LONEP,Lonesome Pine Restaurant,55.0,Regular
+LONEP,Lonesome Pine Restaurant,180.0,Regular
+RICSU,Richter Supermarkt,4456.440032958984,Regular
+RICSU,Richter Supermarkt,210.49999237060547,Regular
+ERNSH,Ernst Handel,1295.9999951720238,VIP
+ERNSH,Ernst Handel,240.7999991029501,VIP
+WANDK,Die Wandernde Kuh,89.99999985098839,Regular
+WANDK,Die Wandernde Kuh,86.39999985694885,Regular
+WANDK,Die Wandernde Kuh,448.8749992568046,Regular
+SIMOB,Simons bistro,570.0,Regular
+FRANK,Frankenversand,288.0,VIP
+FRANK,Frankenversand,720.0,VIP
+FRANK,Frankenversand,350.0,VIP
+FRANK,Frankenversand,750.0,VIP
+FRANK,Frankenversand,193.75,VIP
+FRANR,France restauration,174.50000762939453,Regular
+FRANR,France restauration,492.99999237060547,Regular
+FRANR,France restauration,252.59999084472656,Regular
+BERGS,Berglunds snabbköp,3557.249994110316,VIP
+BERGS,Berglunds snabbköp,258.0,VIP
+WILMK,Wilman Kala,52.35000228881836,Regular
+WILMK,Wilman Kala,84.0,Regular
+WILMK,Wilman Kala,276.0,Regular
+ISLAT,Island Trading,45.0,Regular
+FRANK,Frankenversand,697.5,VIP
+FRANK,Frankenversand,327.99999237060547,VIP
+FRANK,Frankenversand,397.5,VIP
+TORTU,Tortuga Restaurante,62.0,Regular
+TORTU,Tortuga Restaurante,64.39999866485596,Regular
+TORTU,Tortuga Restaurante,408.4500160217285,Regular
+ANTON,Antonio Moreno Taquería,796.3649827426673,Regular
+ANTON,Antonio Moreno Taquería,16.99999988079071,Regular
+SAVEA,Save-a-lot Markets,3800.0,VIP
+SAVEA,Save-a-lot Markets,75.0,VIP
+SAVEA,Save-a-lot Markets,1157.9999542236328,VIP
+SAVEA,Save-a-lot Markets,223.4999942779541,VIP
+BLONP,Blondesddsl père et fils,660.0,Regular
+OLDWO,Old World Delicatessen,654.3750286102295,Regular
+OLDWO,Old World Delicatessen,187.5,Regular
+OLDWO,Old World Delicatessen,420.0,Regular
+GREAL,Great Lakes Food Market,248.39999443888667,Regular
+GREAL,Great Lakes Food Market,107.99999982118607,Regular
+GREAL,Great Lakes Food Market,931.0,Regular
+ANTON,Antonio Moreno Taquería,75.0,Regular
+ANTON,Antonio Moreno Taquería,68.0,Regular
+ANTON,Antonio Moreno Taquería,232.5,Regular
+DUMON,Du monde entier,63.0,Regular
+OTTIK,Ottilies Käseladen,367.99999237060547,Regular
+OTTIK,Ottilies Käseladen,380.0,Regular
+OTTIK,Ottilies Käseladen,1020.0,Regular
+GOURL,Gourmet Lanchonetes,620.0,Regular
+GOURL,Gourmet Lanchonetes,38.599998474121094,Regular
+GOURL,Gourmet Lanchonetes,142.5,Regular
+PICCO,Piccolo und mehr,935.9999965131283,VIP
+PICCO,Piccolo und mehr,468.4499931335449,VIP
+HUNGO,Hungry Owl All-Night Grocers,3637.5,VIP
+HUNGO,Hungry Owl All-Night Grocers,1237.9000091552734,VIP
+HUNGO,Hungry Owl All-Night Grocers,85.5,VIP
+VAFFE,Vaffeljernet,502.1999991685152,Regular
+VAFFE,Vaffeljernet,2462.3999135255817,Regular
+VAFFE,Vaffeljernet,196.0,Regular
+BERGS,Berglunds snabbköp,472.5,VIP
+HANAR,Hanari Carnes,570.0,VIP
+HANAR,Hanari Carnes,292.5,VIP
+QUICK,QUICK-Stop,540.0,VIP
+QUICK,QUICK-Stop,4951.600036621094,VIP
+QUICK,QUICK-Stop,1840.0,VIP
+QUICK,QUICK-Stop,466.8000183105469,VIP
+QUICK,QUICK-Stop,2366.3999633789062,VIP
+ALFKI,Alfreds Futterkiste,878.0000305175781,Regular
+WHITC,White Clover Markets,582.0,VIP
+WHITC,White Clover Markets,379.9499876081944,VIP
+WHITC,White Clover Markets,917.9999935626984,VIP
+WHITC,White Clover Markets,191.2499986588955,VIP
+QUICK,QUICK-Stop,2700.0,VIP
+QUICK,QUICK-Stop,1375.0,VIP
+QUICK,QUICK-Stop,750.0,VIP
+WILMK,Wilman Kala,400.0,Regular
+WILMK,Wilman Kala,152.0,Regular
+WILMK,Wilman Kala,90.0,Regular
+WHITC,White Clover Markets,780.0,VIP
+WHITC,White Clover Markets,216.0,VIP
+LINOD,LINO-Delicateses,48.29999899864197,Regular
+LINOD,LINO-Delicateses,121.5,Regular
+LINOD,LINO-Delicateses,298.125,Regular
+LINOD,LINO-Delicateses,337.5,Regular
+ERNSH,Ernst Handel,315.0,VIP
+ERNSH,Ernst Handel,296.3999997675419,VIP
+ERNSH,Ernst Handel,1411.206009330243,VIP
+ERNSH,Ernst Handel,1299.8374518690632,VIP
+ERNSH,Ernst Handel,113.99999991059303,VIP
+MORGK,Morgenstern Gesundkost,114.0,Regular
+SAVEA,Save-a-lot Markets,71.9999997317791,VIP
+SAVEA,Save-a-lot Markets,134.39999949932098,VIP
+SAVEA,Save-a-lot Markets,399.9999985098839,VIP
+SAVEA,Save-a-lot Markets,1031.9999961555004,VIP
+HUNGO,Hungry Owl All-Night Grocers,1963.499986231327,VIP
+HUNGO,Hungry Owl All-Night Grocers,365.4999974370003,VIP
+HUNGO,Hungry Owl All-Night Grocers,535.4999962449074,VIP
+ALFKI,Alfreds Futterkiste,60.0,Regular
+ALFKI,Alfreds Futterkiste,270.0,Regular
+FOLKO,Folk och fä HB,95.0,VIP
+FOLKO,Folk och fä HB,1925.0,VIP
+FOLKO,Folk och fä HB,525.0,VIP
+QUEEN,Queen Cozinha,132.0,VIP
+QUEEN,Queen Cozinha,157.5,VIP
+QUEEN,Queen Cozinha,306.0,VIP
+HILAA,HILARION-Abastos,250.0,VIP
+HILAA,HILARION-Abastos,128.0,VIP
+OLDWO,Old World Delicatessen,349.00001525878906,Regular
+OLDWO,Old World Delicatessen,1104.0,Regular
+OLDWO,Old World Delicatessen,440.0,Regular
+AROUT,Around the Horn,504.0,Regular
+AROUT,Around the Horn,780.0,Regular
+AROUT,Around the Horn,356.9999974966049,Regular
+THEBI,The Big Cheese,85.4000015258789,Regular
+THEBI,The Big Cheese,95.0,Regular
+GOURL,Gourmet Lanchonetes,1600.0,Regular
+GOURL,Gourmet Lanchonetes,1484.0,Regular
+GOURL,Gourmet Lanchonetes,340.0,Regular
+FRANS,Franchi S.p.A.,45.999999046325684,Regular
+FRANS,Franchi S.p.A.,47.5,Regular
+SAVEA,Save-a-lot Markets,110.39999771118164,VIP
+SAVEA,Save-a-lot Markets,405.2999839782715,VIP
+SAVEA,Save-a-lot Markets,3935.9999084472656,VIP
+HUNGO,Hungry Owl All-Night Grocers,93.47999775230885,VIP
+HUNGO,Hungry Owl All-Night Grocers,1140.0,VIP
+SAVEA,Save-a-lot Markets,558.0,VIP
+SAVEA,Save-a-lot Markets,936.8999862670898,VIP
+SAVEA,Save-a-lot Markets,1045.0,VIP
+SAVEA,Save-a-lot Markets,288.0,VIP
+SAVEA,Save-a-lot Markets,427.5,VIP
+SAVEA,Save-a-lot Markets,789.75,VIP
+SAVEA,Save-a-lot Markets,356.25,VIP
+SAVEA,Save-a-lot Markets,513.0,VIP
+SAVEA,Save-a-lot Markets,119.25,VIP
+BONAP,Bon app',651.0,VIP
+BONAP,Bon app',645.0,VIP
+RANCH,Rancho grande,50.0,Regular
+RANCH,Rancho grande,371.0,Regular
+RANCH,Rancho grande,285.0,Regular
+FRANK,Frankenversand,303.9999997615814,VIP
+FRANK,Frankenversand,111.74999713897705,VIP
+FRANK,Frankenversand,854.9999993294477,VIP
+KOENE,Königlich Essen,1368.0,VIP
+KOENE,Königlich Essen,349.00001525878906,VIP
+KOENE,Königlich Essen,760.0,VIP
+KOENE,Königlich Essen,985.9999847412109,VIP
+LETSS,Let's Stop N Shop,562.5,Regular
+LETSS,Let's Stop N Shop,58.252498626708984,Regular
+LETSS,Let's Stop N Shop,223.4999942779541,Regular
+QUEDE,Que Delícia,378.0,Regular
+QUEDE,Que Delícia,172.0,Regular
+QUICK,QUICK-Stop,923.8750355150551,VIP
+SAVEA,Save-a-lot Markets,57.0,VIP
+SAVEA,Save-a-lot Markets,625.0,VIP
+SAVEA,Save-a-lot Markets,562.5,VIP
+SAVEA,Save-a-lot Markets,325.5,VIP
+WHITC,White Clover Markets,468.4499931335449,VIP
+MEREP,Mère Paillarde,496.0,VIP
+MEREP,Mère Paillarde,142.5,VIP
+FAMIA,Familia Arquibaldo,115.79999542236328,Regular
+FAMIA,Familia Arquibaldo,28.0,Regular
+FAMIA,Familia Arquibaldo,144.0,Regular
+EASTC,Eastern Connection,550.0,Regular
+EASTC,Eastern Connection,105.0,Regular
+REGGC,Reggiani Caseifici,740.9999994188547,Regular
+REGGC,Reggiani Caseifici,360.99999971687794,Regular
+REGGC,Reggiani Caseifici,522.4999995902181,Regular
+QUEEN,Queen Cozinha,388.34999084472656,VIP
+QUEEN,Queen Cozinha,110.39999771118164,VIP
+QUEEN,Queen Cozinha,288.0,VIP
+QUEEN,Queen Cozinha,510.0,VIP
+LINOD,LINO-Delicateses,900.0,Regular
+LINOD,LINO-Delicateses,300.0,Regular
+LINOD,LINO-Delicateses,650.0,Regular
+BONAP,Bon app',248.66251067686824,VIP
+BONAP,Bon app',35.62499997206032,VIP
+BONAP,Bon app',199.97499259524048,VIP
+CHOPS,Chop-suey Chinese,379.9999997019768,Regular
+CHOPS,Chop-suey Chinese,1510.4999988153577,Regular
+BONAP,Bon app',360.0,VIP
+BERGS,Berglunds snabbköp,372.0,VIP
+BERGS,Berglunds snabbköp,911.9999694824219,VIP
+BERGS,Berglunds snabbköp,175.0,VIP
+GOURL,Gourmet Lanchonetes,750.0,Regular
+GOURL,Gourmet Lanchonetes,388.34999084472656,Regular
+GOURL,Gourmet Lanchonetes,360.0,Regular
+LETSS,Let's Stop N Shop,512.9999991506338,Regular
+LETSS,Let's Stop N Shop,23.39999996125698,Regular
+HUNGO,Hungry Owl All-Night Grocers,841.9999694824219,VIP
+HUNGO,Hungry Owl All-Night Grocers,155.0,VIP
+VINET,Vins et alcools Chevalier,24.0,Regular
+VINET,Vins et alcools Chevalier,115.79999542236328,Regular
+SPECD,Spécialités du monde,52.35000228881836,Regular
+VINET,Vins et alcools Chevalier,114.0,Regular
+VINET,Vins et alcools Chevalier,126.0,Regular
+WHITC,White Clover Markets,182.39999321699145,VIP
+WHITC,White Clover Markets,503.9999981224537,VIP
+WHITC,White Clover Markets,303.99999886751175,VIP
+WHITC,White Clover Markets,425.59999841451645,VIP
+AROUT,Around the Horn,227.9999991506338,Regular
+BOTTM,Bottom-Dollar Markets,200.0,Regular
+BOTTM,Bottom-Dollar Markets,1700.0,Regular
+BOTTM,Bottom-Dollar Markets,1217.9999732971191,Regular
+AROUT,Around the Horn,319.1999997496605,Regular
+VAFFE,Vaffeljernet,735.9999819993973,Regular
+QUICK,QUICK-Stop,1500.0,VIP
+QUICK,QUICK-Stop,311.20001220703125,VIP
+QUICK,QUICK-Stop,2475.0,VIP
+QUICK,QUICK-Stop,243.59999465942383,VIP
+CHOPS,Chop-suey Chinese,36.0,Regular
+CHOPS,Chop-suey Chinese,392.0,Regular
+CHOPS,Chop-suey Chinese,443.6999931335449,Regular
+CHOPS,Chop-suey Chinese,1440.0,Regular
+PICCO,Piccolo und mehr,100.0,VIP
+PICCO,Piccolo und mehr,337.74998664855957,VIP
+PICCO,Piccolo und mehr,395.10001373291016,VIP
+PICCO,Piccolo und mehr,1080.0,VIP
+SAVEA,Save-a-lot Markets,396.0,VIP
+SAVEA,Save-a-lot Markets,735.9999847412109,VIP
+SAVEA,Save-a-lot Markets,1064.0,VIP
+ISLAT,Island Trading,570.0,Regular
+ISLAT,Island Trading,330.0,Regular
+ISLAT,Island Trading,180.0,Regular
+WARTH,Wartian Herkku,98.812499307096,Regular
+WARTH,Wartian Herkku,322.9999977350235,Regular
+WARTH,Wartian Herkku,1168.7499918043613,Regular
+RICSU,Richter Supermarkt,337.28399449771644,Regular
+RICSU,Richter Supermarkt,776.6999816894531,Regular
+RICSU,Richter Supermarkt,292.49999951571226,Regular
+RICSU,Richter Supermarkt,225.0,Regular
+NORTS,North/South,144.0,Regular
+NORTS,North/South,108.0,Regular
+FRANS,Franchi S.p.A.,38.0,Regular
+FRANS,Franchi S.p.A.,50.0,Regular
+MAGAA,Magazzini Alimentari Riuniti,55.19999885559082,Regular
+BONAP,Bon app',213.75,VIP
+BONAP,Bon app',855.0,VIP
+BONAP,Bon app',204.75,VIP
+BONAP,Bon app',675.0,VIP
+SPLIR,Split Rail Beer & Ale,1049.9999960884452,Regular
+SPLIR,Split Rail Beer & Ale,303.99999886751175,Regular
+SPLIR,Split Rail Beer & Ale,59.99999977648258,Regular
+SPLIR,Split Rail Beer & Ale,575.9999978542328,Regular
+SAVEA,Save-a-lot Markets,420.0,VIP
+SAVEA,Save-a-lot Markets,385.0,VIP
+SAVEA,Save-a-lot Markets,1478.9999771118164,VIP
+SAVEA,Save-a-lot Markets,798.0,VIP
+RICSU,Richter Supermarkt,624.5999908447266,Regular
+RICSU,Richter Supermarkt,420.0,Regular
+RICSU,Richter Supermarkt,600.0,Regular
+ANATR,Ana Trujillo Emparedados y helados,320.0,Regular
+MAISD,Maison Dewey,126.0,Regular
+MAISD,Maison Dewey,1756.0000610351562,Regular
+MAISD,Maison Dewey,1035.0,Regular
+RATTC,Rattlesnake Canyon Grocery,367.5,VIP
+RATTC,Rattlesnake Canyon Grocery,139.5,VIP
+FOLKO,Folk och fä HB,288.0,VIP
+FOLKO,Folk och fä HB,285.0,VIP
+FOLKO,Folk och fä HB,1484.0,VIP
+FOLKO,Folk och fä HB,2280.0,VIP
+FOLIG,Folies gourmandes,400.0,Regular
+FOLIG,Folies gourmandes,126.0,Regular
+FOLIG,Folies gourmandes,90.0,Regular
+ERNSH,Ernst Handel,179.99999970197678,VIP
+ERNSH,Ernst Handel,2105.9999965131283,VIP
+QUICK,QUICK-Stop,1515.599942559004,VIP
+OTTIK,Ottilies Käseladen,760.0,Regular
+OTTIK,Ottilies Käseladen,1050.0,Regular
+OTTIK,Ottilies Käseladen,500.0,Regular
+SUPRD,Suprêmes délices,28.0,VIP
+AROUT,Around the Horn,84.0,Regular
+AROUT,Around the Horn,625.0,Regular
+AROUT,Around the Horn,510.0,Regular
+AROUT,Around the Horn,258.0,Regular
+VAFFE,Vaffeljernet,275.0249889124185,Regular
+VAFFE,Vaffeljernet,99.7499999217689,Regular
+VAFFE,Vaffeljernet,570.0,Regular
+VAFFE,Vaffeljernet,739.4999885559082,Regular
+HANAR,Hanari Carnes,236.25,VIP
+ERNSH,Ernst Handel,344.0,VIP
+LEHMS,Lehmanns Marktstand,2228.220016479492,Regular
+LEHMS,Lehmanns Marktstand,1375.0,Regular
+ERNSH,Ernst Handel,1287.0,VIP
+ERNSH,Ernst Handel,699.9999973922968,VIP
+ERNSH,Ernst Handel,43.3999998383224,VIP
+FOLKO,Folk och fä HB,18.75,VIP
+FOLKO,Folk och fä HB,850.0,VIP
+THECR,The Cracker Box,186.0,Regular
+THECR,The Cracker Box,42.0,Regular
+ERNSH,Ernst Handel,189.9999998509884,VIP
+ERNSH,Ernst Handel,159.59999987483025,VIP
+ERNSH,Ernst Handel,243.6749998088926,VIP
+ERNSH,Ernst Handel,6041.999995261431,VIP
+GOURL,Gourmet Lanchonetes,223.99999916553497,Regular
+BERGS,Berglunds snabbköp,96.49999618530273,VIP
+MORGK,Morgenstern Gesundkost,349.00001525878906,Regular
+MORGK,Morgenstern Gesundkost,985.9999847412109,Regular
+LILAS,LILA-Supermercado,525.0,Regular
+LILAS,LILA-Supermercado,195.0,Regular
+WARTH,Wartian Herkku,17.87999947562814,Regular
+WARTH,Wartian Herkku,607.9999977350235,Regular
+WARTH,Wartian Herkku,350.0,Regular
+CACTU,Cactus Comidas para llevar,12.5,Regular
+HANAR,Hanari Carnes,125.0,VIP
+HANAR,Hanari Carnes,1317.5,VIP
+MAGAA,Magazzini Alimentari Riuniti,570.0,Regular
+MAGAA,Magazzini Alimentari Riuniti,30.59999978542328,Regular
+MAGAA,Magazzini Alimentari Riuniti,887.3999743223192,Regular
+GROSR,GROSELLA-Restaurante,310.0,Regular
+GROSR,GROSELLA-Restaurante,77.5,Regular
+QUEEN,Queen Cozinha,959.9999964237213,VIP
+QUEEN,Queen Cozinha,310.6799915184081,VIP
+QUEEN,Queen Cozinha,260.3999990299344,VIP
+LAMAI,La maison d'Asie,270.74999978765845,Regular
+LAMAI,La maison d'Asie,2352.0100155504047,Regular
+QUICK,QUICK-Stop,436.9999905973673,VIP
+QUICK,QUICK-Stop,294.499999769032,VIP
+FOLIG,Folies gourmandes,1875.0,Regular
+FOLIG,Folies gourmandes,270.0,Regular
+FOLIG,Folies gourmandes,1317.0000457763672,Regular
+FOLIG,Folies gourmandes,225.0,Regular
+GOURL,Gourmet Lanchonetes,76.4999994635582,Regular
+GOURL,Gourmet Lanchonetes,645.999995470047,Regular
+FRANK,Frankenversand,1646.4070108852834,VIP
+FRANK,Frankenversand,183.349992608279,VIP
+WOLZA,Wolski  Zajazd,190.0,Regular
+WOLZA,Wolski  Zajazd,22.34999942779541,Regular
+WOLZA,Wolski  Zajazd,187.5,Regular
+AROUT,Around the Horn,135.09999465942383,Regular
+AROUT,Around the Horn,56.0,Regular
+QUEDE,Que Delícia,278.999998960644,Regular
+QUEDE,Que Delícia,35.75999895125628,Regular
+ERNSH,Ernst Handel,1134.2500495910645,VIP
+ERNSH,Ernst Handel,1023.75,VIP
+HILAA,HILARION-Abastos,524.6639903550447,VIP
+HILAA,HILARION-Abastos,194.50000762939453,VIP
+HILAA,HILARION-Abastos,930.9999965317547,VIP
+HILAA,HILARION-Abastos,691.1999974250793,VIP
+DRACD,Drachenblut Delikatessen,420.0,Regular
+ISLAT,Island Trading,98.5999984741211,Regular
+ISLAT,Island Trading,347.99999237060547,Regular
+KOENE,Königlich Essen,101.99999928474426,VIP
+KOENE,Königlich Essen,76.4999994635582,VIP
+KOENE,Königlich Essen,1375.0,VIP
+SEVES,Seven Seas Imports,944.9999984353781,Regular
+SEVES,Seven Seas Imports,476.99999921023846,Regular
+SEVES,Seven Seas Imports,46.93499872066081,Regular
+BOLID,Bólido Comidas preparadas,1170.0,Regular
+BOLID,Bólido Comidas preparadas,1856.8500137329102,Regular
+SIMOB,Simons bistro,485.4374885559082,Regular
+SIMOB,Simons bistro,1192.5,Regular
+SIMOB,Simons bistro,1080.0,Regular
+SIMOB,Simons bistro,184.87499713897705,Regular
+WELLI,Wellington Importadora,209.7599954867363,Regular
+WELLI,Wellington Importadora,199.4999998435378,Regular
+WELLI,Wellington Importadora,783.7499993853271,Regular
+SEVES,Seven Seas Imports,1116.0,Regular
+SEVES,Seven Seas Imports,1094.3999633789062,Regular
+SEVES,Seven Seas Imports,67.99999952316284,Regular
+THEBI,The Big Cheese,140.0,Regular
+THEBI,The Big Cheese,2635.0,Regular
+VICTE,Victuailles en stock,285.0,Regular
+VICTE,Victuailles en stock,42.099998474121094,Regular
+VICTE,Victuailles en stock,112.5,Regular
+FRANS,Franchi S.p.A.,18.399999618530273,Regular
+OLDWO,Old World Delicatessen,645.999995470047,Regular
+OLDWO,Old World Delicatessen,764.999994635582,Regular
+WELLI,Wellington Importadora,140.0,Regular
+LAUGB,Laughing Bacchus Wine Cellars,42.0,Regular
+LAUGB,Laughing Bacchus Wine Cellars,70.0,Regular
+LAUGB,Laughing Bacchus Wine Cellars,75.0,Regular
+LINOD,LINO-Delicateses,137.99999713897705,Regular
+LINOD,LINO-Delicateses,162.0,Regular
+LINOD,LINO-Delicateses,551.9999885559082,Regular
+REGGC,Reggiani Caseifici,179.99999970197678,Regular
+REGGC,Reggiani Caseifici,1252.799970459938,Regular
+REGGC,Reggiani Caseifici,260.0,Regular
+RICAR,Ricardo Adocicados,182.39999932050705,Regular
+RICAR,Ricardo Adocicados,420.0,Regular
+VICTE,Victuailles en stock,192.99999237060547,Regular
+VICTE,Victuailles en stock,781.9999945163727,Regular
+VICTE,Victuailles en stock,86.69999939203262,Regular
+VICTE,Victuailles en stock,726.7499949038029,Regular
+SAVEA,Save-a-lot Markets,40.0,VIP
+GREAL,Great Lakes Food Market,7509.749994110316,Regular
+GREAL,Great Lakes Food Market,936.6999847695231,Regular
+KOENE,Königlich Essen,1061.819976990223,VIP
+KOENE,Königlich Essen,7905.0,VIP
+KOENE,Königlich Essen,938.3999739646913,VIP
+KOENE,Königlich Essen,1047.6249764412642,VIP
+MAGAA,Magazzini Alimentari Riuniti,640.0,Regular
+MAGAA,Magazzini Alimentari Riuniti,192.99999237060547,Regular
+CACTU,Cactus Comidas para llevar,322.0,Regular
+CACTU,Cactus Comidas para llevar,155.0,Regular
+RATTC,Rattlesnake Canyon Grocery,1140.0,VIP
+SPLIR,Split Rail Beer & Ale,360.0,Regular
+SPLIR,Split Rail Beer & Ale,318.0,Regular
+TRAIH,Trail's Head Gourmet Provisioners,147.89999771118164,Regular
+TRAIH,Trail's Head Gourmet Provisioners,90.0,Regular
+LILAS,LILA-Supermercado,377.99999937415123,Regular
+LILAS,LILA-Supermercado,292.5,Regular
+LILAS,LILA-Supermercado,1979.9999967217445,Regular
+LILAS,LILA-Supermercado,175.49999970942736,Regular
+FOLKO,Folk och fä HB,115.79999542236328,VIP
+FOLKO,Folk och fä HB,135.0,VIP
+DRACD,Drachenblut Delikatessen,374.75999450683594,Regular
+DRACD,Drachenblut Delikatessen,655.9999847412109,Regular
+BLONP,Blondesddsl père et fils,437.5,Regular
+BLONP,Blondesddsl père et fils,292.5,Regular
+BONAP,Bon app',465.0,VIP
+BONAP,Bon app',378.0,VIP
+RANCH,Rancho grande,405.0,Regular
+RANCH,Rancho grande,527.0,Regular
+ISLAT,Island Trading,190.0,Regular
+ISLAT,Island Trading,800.0,Regular
+ISLAT,Island Trading,60.0,Regular
+ISLAT,Island Trading,714.0,Regular
+TRADH,Tradição Hipermercados,150.0,Regular
+TRADH,Tradição Hipermercados,504.0,Regular
+TRADH,Tradição Hipermercados,1020.0,Regular
+TRADH,Tradição Hipermercados,300.0,Regular
+SANTG,Santé Gourmet,18.399999618530273,Regular
+SANTG,Santé Gourmet,144.0,Regular
+SANTG,Santé Gourmet,2108.0,Regular
+SANTG,Santé Gourmet,414.0,Regular
+LAMAI,La maison d'Asie,14.39999994635582,Regular
+LAMAI,La maison d'Asie,111.99999958276749,Regular
+LAMAI,La maison d'Asie,248.9600088381767,Regular
+LAMAI,La maison d'Asie,99.75,Regular
+OTTIK,Ottilies Käseladen,539.9999991059303,Regular
+OTTIK,Ottilies Käseladen,101.24999983236194,Regular
+OTTIK,Ottilies Käseladen,265.67999338030813,Regular
+TRADH,Tradição Hipermercados,940.8040062201619,Regular
+TRADH,Tradição Hipermercados,491.90998801752926,Regular
+ALFKI,Alfreds Futterkiste,825.0,Regular
+ALFKI,Alfreds Futterkiste,20.799999922513962,Regular
+ERNSH,Ernst Handel,1092.0,VIP
+ERNSH,Ernst Handel,108.0,VIP
+ERNSH,Ernst Handel,468.0,VIP
+ERNSH,Ernst Handel,2040.0,VIP
+ERNSH,Ernst Handel,997.5,VIP
+BERGS,Berglunds snabbköp,36.0,VIP
+BERGS,Berglunds snabbköp,459.99999046325684,VIP
+BERGS,Berglunds snabbköp,285.0,VIP
+BERGS,Berglunds snabbköp,283.5,VIP
+LINOD,LINO-Delicateses,54.0,Regular
+LINOD,LINO-Delicateses,1171.875,Regular
+LINOD,LINO-Delicateses,712.5,Regular
+TRADH,Tradição Hipermercados,357.74999940767884,Regular
+TRADH,Tradição Hipermercados,469.7999889224768,Regular
+LINOD,LINO-Delicateses,67.19999974966049,Regular
+LINOD,LINO-Delicateses,143.9999994635582,Regular
+SUPRD,Suprêmes délices,496.0,VIP
+SUPRD,Suprêmes délices,1140.0,VIP
+SUPRD,Suprêmes délices,2750.0,VIP
+SUPRD,Suprêmes délices,195.0,VIP
+TORTU,Tortuga Restaurante,315.0,Regular
+TORTU,Tortuga Restaurante,230.0,Regular
+TORTU,Tortuga Restaurante,250.0,Regular
+TORTU,Tortuga Restaurante,180.0,Regular
+VICTE,Victuailles en stock,159.0,Regular
+PICCO,Piccolo und mehr,735.0,VIP
+QUICK,QUICK-Stop,566.9999990612268,VIP
+QUICK,QUICK-Stop,404.99999932944775,VIP
+QUICK,QUICK-Stop,529.1999991238117,VIP
+QUICK,QUICK-Stop,715.4999988153577,VIP
+QUICK,QUICK-Stop,1596.0,VIP
+SUPRD,Suprêmes délices,462.0,VIP
+SUPRD,Suprêmes délices,450.0,VIP
+SUPRD,Suprêmes délices,200.0,VIP
+SAVEA,Save-a-lot Markets,1151.9999957084656,VIP
+SAVEA,Save-a-lot Markets,88.31999783992768,VIP
+SAVEA,Save-a-lot Markets,1247.9999953508377,VIP
+SAVEA,Save-a-lot Markets,273.5999989807606,VIP
+SAVEA,Save-a-lot Markets,1223.9999954402447,VIP
+SAVEA,Save-a-lot Markets,945.9999964758754,VIP
+CONSH,Consolidated Holdings,640.5000114440918,Regular
+CONSH,Consolidated Holdings,291.0,Regular
+KOENE,Königlich Essen,490.0,VIP
+KOENE,Königlich Essen,477.81898964560037,VIP
+VICTE,Victuailles en stock,237.99999833106995,Regular
+VICTE,Victuailles en stock,8.499999940395355,Regular
+VICTE,Victuailles en stock,382.499997317791,Regular
+RICAR,Ricardo Adocicados,90.24999992921948,Regular
+RICAR,Ricardo Adocicados,132.99999989569187,Regular
+RICAR,Ricardo Adocicados,185.24999985471368,Regular
+RICAR,Ricardo Adocicados,2194.499998278916,Regular
+RATTC,Rattlesnake Canyon Grocery,285.0,VIP
+RATTC,Rattlesnake Canyon Grocery,234.0,VIP
+RATTC,Rattlesnake Canyon Grocery,2464.9999618530273,VIP
+BLAUS,Blauer See Delikatessen,625.0,Regular
+ERNSH,Ernst Handel,2634.99998152256,VIP
+ERNSH,Ernst Handel,331.49999767541885,VIP
+OLDWO,Old World Delicatessen,872.5000381469727,Regular
+OLDWO,Old World Delicatessen,175.0,Regular
+OLDWO,Old World Delicatessen,912.0,Regular
+OLDWO,Old World Delicatessen,268.3874883905054,Regular
+ANTON,Antonio Moreno Taquería,380.0,Regular
+ANTON,Antonio Moreno Taquería,280.0,Regular
+BERGS,Berglunds snabbköp,300.0,VIP
+BERGS,Berglunds snabbköp,819.7874879837036,VIP
+BERGS,Berglunds snabbköp,928.4250068664551,VIP
+LACOR,La corne d'abondance,150.0,Regular
+LACOR,La corne d'abondance,439.00001525878906,Regular
+LACOR,La corne d'abondance,60.0,Regular
+FRANK,Frankenversand,135.0,VIP
+FRANK,Frankenversand,195.56249499320984,VIP
+FRANK,Frankenversand,748.125,VIP
+FRANR,France restauration,159.0,Regular
+FRANR,France restauration,360.0,Regular
+WHITC,White Clover Markets,1638.0,VIP
+WHITC,White Clover Markets,1250.0,VIP
+WHITC,White Clover Markets,400.0,VIP
+WHITC,White Clover Markets,87.5,VIP
+WHITC,White Clover Markets,147.89999771118164,VIP
+LEHMS,Lehmanns Marktstand,525.0,Regular
+LEHMS,Lehmanns Marktstand,56.0,Regular
+HILAA,HILARION-Abastos,305.9999978542328,VIP
+HILAA,HILARION-Abastos,135.14999905228615,VIP
+AROUT,Around the Horn,72.0,Regular
+AROUT,Around the Horn,210.0,Regular
+QUICK,QUICK-Stop,15019.499988220632,VIP
+QUICK,QUICK-Stop,1367.9999989271164,VIP
+BERGS,Berglunds snabbköp,299.25,VIP
+BERGS,Berglunds snabbköp,20.25,VIP
+BERGS,Berglunds snabbköp,776.6999816894531,VIP
+LONEP,Lonesome Pine Restaurant,98.39999771118164,Regular
+QUEEN,Queen Cozinha,624.5999908447266,VIP
+QUEEN,Queen Cozinha,540.0,VIP
+QUEEN,Queen Cozinha,755.9999987483025,VIP
+SEVES,Seven Seas Imports,720.0,Regular
+SEVES,Seven Seas Imports,210.0,Regular
+SEVES,Seven Seas Imports,450.0,Regular
+SEVES,Seven Seas Imports,250.0,Regular
+WOLZA,Wolski  Zajazd,54.0,Regular
+WOLZA,Wolski  Zajazd,106.0,Regular
+BONAP,Bon app',1187.4999990686774,VIP
+BONAP,Bon app',198.9300085414946,VIP
+BONAP,Bon app',592.7999995350838,VIP
+GODOS,Godos Cocina Típica,227.99999982118607,Regular
+GODOS,Godos Cocina Típica,936.6999847695231,Regular
+GODOS,Godos Cocina Típica,473.8124996284023,Regular
+GODOS,Godos Cocina Típica,419.947484450005,Regular
+WILMK,Wilman Kala,200.0,Regular
+WILMK,Wilman Kala,136.79999542236328,Regular
+GODOS,Godos Cocina Típica,310.0,Regular
+BERGS,Berglunds snabbköp,229.99999523162842,VIP
+BERGS,Berglunds snabbköp,179.54999970272183,VIP
+BERGS,Berglunds snabbköp,300.0,VIP
+BONAP,Bon app',252.0,VIP
+BONAP,Bon app',665.0,VIP
+RICAR,Ricardo Adocicados,392.6250171661377,Regular
+RICAR,Ricardo Adocicados,1562.5,Regular
+QUICK,QUICK-Stop,1538.999998793006,VIP
+WILMK,Wilman Kala,220.79999542236328,Regular
+WILMK,Wilman Kala,210.49999237060547,Regular
+WILMK,Wilman Kala,180.0,Regular
+FOLKO,Folk och fä HB,215.9999991953373,VIP
+FOLKO,Folk och fä HB,683.9999974519014,VIP
+FOLKO,Folk och fä HB,599.9999977648258,VIP
+CACTU,Cactus Comidas para llevar,150.0,Regular
+SAVEA,Save-a-lot Markets,350.0,VIP
+SAVEA,Save-a-lot Markets,339.9999976158142,VIP
+SAVEA,Save-a-lot Markets,202.63999339103702,VIP
+LONEP,Lonesome Pine Restaurant,36.0,Regular
+LETSS,Let's Stop N Shop,379.9999997019768,Regular
+LETSS,Let's Stop N Shop,758.0999994054437,Regular
+LETSS,Let's Stop N Shop,239.96999111428858,Regular
+SUPRD,Suprêmes délices,380.0,VIP
+SUPRD,Suprêmes délices,54.0,VIP
+SUPRD,Suprêmes délices,450.0,VIP
+SUPRD,Suprêmes délices,325.0,VIP
+HANAR,Hanari Carnes,2170.0,VIP
+HANAR,Hanari Carnes,437.5,VIP
+HANAR,Hanari Carnes,520.0,VIP
+GALED,Galería del gastrónomo,70.0,Regular
+GODOS,Godos Cocina Típica,380.0,Regular
+GODOS,Godos Cocina Típica,225.0,Regular
+RATTC,Rattlesnake Canyon Grocery,840.0,VIP
+RATTC,Rattlesnake Canyon Grocery,10540.0,VIP
+DUMON,Du monde entier,585.0,Regular
+DUMON,Du monde entier,140.0,Regular
+DUMON,Du monde entier,135.09999465942383,Regular
+LEHMS,Lehmanns Marktstand,368.93249101314694,Regular
+MAISD,Maison Dewey,2089.9999983608723,Regular
+KOENE,Königlich Essen,1200.0,VIP
+KOENE,Königlich Essen,45.0,VIP
+KOENE,Königlich Essen,2970.9600219726562,VIP
+KOENE,Königlich Essen,906.1499786376953,VIP
+KOENE,Königlich Essen,380.0,VIP
+SAVEA,Save-a-lot Markets,159.59999987483025,VIP
+SAVEA,Save-a-lot Markets,1709.9999986588955,VIP
+SAVEA,Save-a-lot Markets,883.499999307096,VIP
+ERNSH,Ernst Handel,495.0,VIP
+ERNSH,Ernst Handel,810.0,VIP
+ERNSH,Ernst Handel,1674.3999652862549,VIP
+ERNSH,Ernst Handel,3400.0,VIP
+MAISD,Maison Dewey,142.5,Regular
+MAISD,Maison Dewey,608.0,Regular
+HUNGO,Hungry Owl All-Night Grocers,9903.200073242188,VIP
+HUNGO,Hungry Owl All-Night Grocers,932.0399780273438,VIP
+OCEAN,Océano Atlántico Ltda.,30.0,Regular
+LILAS,LILA-Supermercado,122.39999914169312,Regular
+WELLI,Wellington Importadora,33.75,Regular
+HILAA,HILARION-Abastos,289.4999885559082,VIP
+HILAA,HILARION-Abastos,645.0,VIP
+FOLKO,Folk och fä HB,611.9999957084656,VIP
+FOLKO,Folk och fä HB,251.42999434590342,VIP
+HANAR,Hanari Carnes,240.0,VIP
+HANAR,Hanari Carnes,442.0499839782715,VIP
+HANAR,Hanari Carnes,250.0,VIP
+WHITC,White Clover Markets,198.75,VIP
+WHITC,White Clover Markets,1725.4999732971191,VIP
+WELLI,Wellington Importadora,341.9999997317791,Regular
+WOLZA,Wolski  Zajazd,427.5,Regular
+SPECD,Spécialités du monde,108.5,Regular
+REGGC,Reggiani Caseifici,569.9999995529652,Regular
+REGGC,Reggiani Caseifici,93.09999992698431,Regular
+SANTG,Santé Gourmet,360.0,Regular
+SANTG,Santé Gourmet,261.7500114440918,Regular
+SANTG,Santé Gourmet,48.24999809265137,Regular
+WILMK,Wilman Kala,110.39999771118164,Regular
+WILMK,Wilman Kala,200.0,Regular
+WILMK,Wilman Kala,142.5,Regular
+GODOS,Godos Cocina Típica,180.0,Regular
+GODOS,Godos Cocina Típica,468.0,Regular
+GODOS,Godos Cocina Típica,210.0,Regular
+HUNGO,Hungry Owl All-Night Grocers,630.0,VIP
+HUNGO,Hungry Owl All-Night Grocers,5570.5500411987305,VIP
+QUEEN,Queen Cozinha,495.0,VIP
+QUEEN,Queen Cozinha,75.0,VIP
+QUEEN,Queen Cozinha,198.75,VIP
+QUEEN,Queen Cozinha,537.5,VIP
+TORTU,Tortuga Restaurante,390.0,Regular
+TORTU,Tortuga Restaurante,75.0,Regular
+TORTU,Tortuga Restaurante,74.49999809265137,Regular
+RANCH,Rancho grande,104.70000457763672,Regular
+RANCH,Rancho grande,192.0,Regular
+RANCH,Rancho grande,390.0,Regular
+ROMEY,Romero y tomillo,25.889999389648438,Regular
+ROMEY,Romero y tomillo,340.0,Regular
+BOTTM,Bottom-Dollar Markets,810.0,Regular
+BOTTM,Bottom-Dollar Markets,637.5,Regular
+LINOD,LINO-Delicateses,418.8000183105469,Regular
+LINOD,LINO-Delicateses,336.0,Regular
+LINOD,LINO-Delicateses,367.99999237060547,Regular
+AROUT,Around the Horn,390.0,Regular
+VAFFE,Vaffeljernet,180.0,Regular
+VAFFE,Vaffeljernet,1756.0000610351562,Regular
+HANAR,Hanari Carnes,585.0,VIP
+HANAR,Hanari Carnes,157.5,VIP
+LAMAI,La maison d'Asie,111.99999958276749,Regular
+LAMAI,La maison d'Asie,367.99999862909317,Regular
+LAMAI,La maison d'Asie,268.79999899864197,Regular
+BERGS,Berglunds snabbköp,557.999999076128,VIP
+BERGS,Berglunds snabbköp,1231.1999567627909,VIP
+BERGS,Berglunds snabbköp,46.5,VIP
+HANAR,Hanari Carnes,403.7499971687794,VIP
+HANAR,Hanari Carnes,71.39999949932098,VIP
+ANATR,Ana Trujillo Emparedados y helados,42.0,Regular
+ANATR,Ana Trujillo Emparedados y helados,60.0,Regular
+ANATR,Ana Trujillo Emparedados y helados,64.39999866485596,Regular
+ANATR,Ana Trujillo Emparedados y helados,347.99999237060547,Regular
+LACOR,La corne d'abondance,405.0,Regular
+LACOR,La corne d'abondance,35.0,Regular
+LACOR,La corne d'abondance,360.0,Regular
+GALED,Galería del gastrónomo,47.5,Regular
+GALED,Galería del gastrónomo,90.0,Regular
+FRANK,Frankenversand,600.0,VIP
+FRANK,Frankenversand,379.75,VIP
+FRANK,Frankenversand,195.0,VIP
+SUPRD,Suprêmes délices,360.0,VIP
+SUPRD,Suprêmes délices,1097.5000381469727,VIP
+SUPRD,Suprêmes délices,479.99999821186066,VIP
+SUPRD,Suprêmes délices,317.9999988153577,VIP
+RICSU,Richter Supermarkt,214.19999849796295,Regular
+RICSU,Richter Supermarkt,585.0,Regular
+BONAP,Bon app',471.1500198192894,VIP
+BONAP,Bon app',621.1799893584848,VIP
+BONAP,Bon app',556.7999877929688,VIP
+BONAP,Bon app',139.499999769032,VIP
+ISLAT,Island Trading,65.5999984741211,Regular
+ISLAT,Island Trading,855.0,Regular
+LEHMS,Lehmanns Marktstand,500.0,Regular
+WELLI,Wellington Importadora,378.0,Regular
+WELLI,Wellington Importadora,187.5,Regular
+WELLI,Wellington Importadora,54.0,Regular
+GREAL,Great Lakes Food Market,455.9999983012676,Regular
+CACTU,Cactus Comidas para llevar,364.79998779296875,Regular
+CACTU,Cactus Comidas para llevar,280.0,Regular
+QUICK,QUICK-Stop,90.0,VIP
+QUICK,QUICK-Stop,828.0,VIP
+QUICK,QUICK-Stop,1249.5,VIP
+QUICK,QUICK-Stop,564.375,VIP
+MAGAA,Magazzini Alimentari Riuniti,161.49999886751175,Regular
+MAGAA,Magazzini Alimentari Riuniti,475.9999966621399,Regular
+BONAP,Bon app',240.0,VIP
+BONAP,Bon app',120.0,VIP
+SAVEA,Save-a-lot Markets,412.5,VIP
+SAVEA,Save-a-lot Markets,1109.2499828338623,VIP
+SAVEA,Save-a-lot Markets,750.0,VIP
+SAVEA,Save-a-lot Markets,1739.9999618530273,VIP
+REGGC,Reggiani Caseifici,560.0,Regular
+BSBEV,B's Beverages,90.0,Regular
+BSBEV,B's Beverages,441.0,Regular
+BSBEV,B's Beverages,180.0,Regular
+BOTTM,Bottom-Dollar Markets,78.75,Regular
+BOTTM,Bottom-Dollar Markets,262.5750102996826,Regular
+BOTTM,Bottom-Dollar Markets,684.0,Regular
+MORGK,Morgenstern Gesundkost,120.0,Regular
+MORGK,Morgenstern Gesundkost,125.0,Regular
+VAFFE,Vaffeljernet,775.0,Regular
+VAFFE,Vaffeljernet,112.5,Regular
+VAFFE,Vaffeljernet,520.0,Regular
+BSBEV,B's Beverages,220.0,Regular
+GODOS,Godos Cocina Típica,146.25,Regular
+GODOS,Godos Cocina Típica,2120.0,Regular
+GODOS,Godos Cocina Típica,96.0,Regular
+BOTTM,Bottom-Dollar Markets,300.0,Regular
+BOTTM,Bottom-Dollar Markets,930.0,Regular
+BOTTM,Bottom-Dollar Markets,234.0,Regular
+BOTTM,Bottom-Dollar Markets,2957.999954223633,Regular
+MAGAA,Magazzini Alimentari Riuniti,110.0,Regular
+RICSU,Richter Supermarkt,35.62499997206032,Regular
+RICSU,Richter Supermarkt,55.0049977824837,Regular
+RICSU,Richter Supermarkt,368.12499971129,Regular
+ALFKI,Alfreds Futterkiste,379.9999997019768,Regular
+ALFKI,Alfreds Futterkiste,91.19999694824219,Regular
+AROUT,Around the Horn,3847.499996982515,Regular
+AROUT,Around the Horn,593.7499995343387,Regular
+LINOD,LINO-Delicateses,415.3100152456759,Regular
+LINOD,LINO-Delicateses,265.62499813735485,Regular
+LINOD,LINO-Delicateses,285.0,Regular
+LINOD,LINO-Delicateses,693.599995136261,Regular
+FOLKO,Folk och fä HB,74.3999997228384,VIP
+BLAUS,Blauer See Delikatessen,120.0,Regular
+BLAUS,Blauer See Delikatessen,133.0,Regular
+BLAUS,Blauer See Delikatessen,424.0,Regular
+HILAA,HILARION-Abastos,776.6999816894531,VIP
+HILAA,HILARION-Abastos,720.0,VIP
+HILAA,HILARION-Abastos,266.0,VIP
+OCEAN,Océano Atlántico Ltda.,427.00000762939453,Regular
+OCEAN,Océano Atlántico Ltda.,180.0,Regular
+OCEAN,Océano Atlántico Ltda.,173.99999618530273,Regular
+GOURL,Gourmet Lanchonetes,131.749999076128,Regular
+HILAA,HILARION-Abastos,33.75,VIP
+HILAA,HILARION-Abastos,231.59999084472656,VIP
+QUEEN,Queen Cozinha,39.89999996870756,VIP
+QUEEN,Queen Cozinha,1080.0,VIP
+QUICK,QUICK-Stop,1350.0,VIP
+QUICK,QUICK-Stop,462.0,VIP
+QUICK,QUICK-Stop,655.9999847412109,VIP
+QUICK,QUICK-Stop,324.0,VIP
+QUICK,QUICK-Stop,792.0,VIP
+FURIB,Furia Bacalhau e Frutos do Mar,57.799999594688416,Regular
+SPECD,Spécialités du monde,375.0,Regular
+SPECD,Spécialités du monde,1317.5,Regular
+SPECD,Spécialités du monde,360.0,Regular
+OLDWO,Old World Delicatessen,848.0,Regular
+CHOPS,Chop-suey Chinese,208.0,Regular
+CHOPS,Chop-suey Chinese,387.5999972820282,Regular
+CHOPS,Chop-suey Chinese,502.85998869180685,Regular
+TOMSP,Toms Spezialitäten,110.39999771118164,Regular
+TOMSP,Toms Spezialitäten,800.0,Regular
+ERNSH,Ernst Handel,1140.0,VIP
+ERNSH,Ernst Handel,135.0,VIP
+ERNSH,Ernst Handel,133.0,VIP
+COMMI,Comércio Mineiro,108.0,Regular
+BOLID,Bólido Comidas preparadas,223.99999916553497,Regular
+FRANR,France restauration,1733.0600128173828,Regular
+LACOR,La corne d'abondance,234.0,Regular
+LACOR,La corne d'abondance,17.5,Regular
+LACOR,La corne d'abondance,156.14999771118164,Regular
+LACOR,La corne d'abondance,57.89999771118164,Regular
+LACOR,La corne d'abondance,77.5,Regular
+SPLIR,Split Rail Beer & Ale,439.00001525878906,Regular
+BOTTM,Bottom-Dollar Markets,640.0,Regular
+BOTTM,Bottom-Dollar Markets,77.5,Regular
+HILAA,HILARION-Abastos,911.9999694824219,VIP
+FOLKO,Folk och fä HB,540.0,VIP
+FOLKO,Folk och fä HB,285.0,VIP
+FOLKO,Folk och fä HB,530.0,VIP
+FOLKO,Folk och fä HB,878.0000305175781,VIP
+MAISD,Maison Dewey,679.9999952316284,Regular
+MAISD,Maison Dewey,339.9999976158142,Regular
+MAISD,Maison Dewey,183.99999618530273,Regular
+MAISD,Maison Dewey,99.19500319540498,Regular
+ERNSH,Ernst Handel,540.0,VIP
+ERNSH,Ernst Handel,760.0,VIP
+ERNSH,Ernst Handel,360.0,VIP
+ERNSH,Ernst Handel,1317.0000457763672,VIP
+ERNSH,Ernst Handel,300.0,VIP
+ERNSH,Ernst Handel,1536.5000534057617,VIP
+FOLKO,Folk och fä HB,247.999999076128,VIP
+HANAR,Hanari Carnes,15810.0,VIP
+BOTTM,Bottom-Dollar Markets,600.0,Regular
+BOTTM,Bottom-Dollar Markets,414.0,Regular
+SAVEA,Save-a-lot Markets,428.3999969959259,VIP
+SAVEA,Save-a-lot Markets,292.5,VIP
+SAVEA,Save-a-lot Markets,959.7500419616699,VIP
+SAVEA,Save-a-lot Markets,90.0,VIP
+SAVEA,Save-a-lot Markets,760.0,VIP
+HUNGO,Hungry Owl All-Night Grocers,565.3800237831473,VIP
+HUNGO,Hungry Owl All-Night Grocers,449.99999925494194,VIP
+HUNGO,Hungry Owl All-Night Grocers,1007.99999833107,VIP
+OCEAN,Océano Atlántico Ltda.,630.0,Regular
+OCEAN,Océano Atlántico Ltda.,1215.0,Regular
+OCEAN,Océano Atlántico Ltda.,180.0,Regular
+OCEAN,Océano Atlántico Ltda.,195.0,Regular
+EASTC,Eastern Connection,1800.0,Regular
+EASTC,Eastern Connection,276.0,Regular
+EASTC,Eastern Connection,695.9999847412109,Regular
+RATTC,Rattlesnake Canyon Grocery,1800.0,VIP
+RATTC,Rattlesnake Canyon Grocery,1774.7999695956707,VIP
+QUEDE,Que Delícia,1000.0,Regular
+QUEDE,Que Delícia,315.0,Regular
+QUEDE,Que Delícia,38.599998474121094,Regular
+ERNSH,Ernst Handel,650.0,VIP
+ERNSH,Ernst Handel,713.9999949932098,VIP
+ERNSH,Ernst Handel,1325.9999907016754,VIP
+ERNSH,Ernst Handel,1598.8499887883663,VIP
+QUICK,QUICK-Stop,759.9999971687794,VIP
+QUICK,QUICK-Stop,239.99999910593033,VIP
+QUICK,QUICK-Stop,1295.9999951720238,VIP
+THEBI,The Big Cheese,69.5999984741211,Regular
+FOLKO,Folk och fä HB,4642.125034332275,VIP
+FOLKO,Folk och fä HB,253.31248998641968,VIP
+VAFFE,Vaffeljernet,940.4999992623925,Regular
+PERIC,Pericles Comidas clásicas,1060.0,Regular
+PERIC,Pericles Comidas clásicas,136.0,Regular
+QUICK,QUICK-Stop,560.0,VIP
+LILAS,LILA-Supermercado,1600.0,Regular
+LILAS,LILA-Supermercado,180.0,Regular
+LILAS,LILA-Supermercado,105.0,Regular
+WOLZA,Wolski  Zajazd,54.0,Regular
+WOLZA,Wolski  Zajazd,199.5,Regular
+WOLZA,Wolski  Zajazd,200.0,Regular
+WOLZA,Wolski  Zajazd,232.5,Regular
+OTTIK,Ottilies Käseladen,183.349992608279,Regular
+OTTIK,Ottilies Käseladen,755.2499994076788,Regular
+OTTIK,Ottilies Käseladen,259.34999979659915,Regular
+RATTC,Rattlesnake Canyon Grocery,412.5,VIP
+RATTC,Rattlesnake Canyon Grocery,101.25,VIP
+RATTC,Rattlesnake Canyon Grocery,390.0,VIP
+FOLKO,Folk och fä HB,1800.0,VIP
+FOLKO,Folk och fä HB,525.0,VIP
+FOLKO,Folk och fä HB,300.0,VIP
+FOLKO,Folk och fä HB,144.0,VIP
+SAVEA,Save-a-lot Markets,336.0,VIP
+SAVEA,Save-a-lot Markets,229.4999983906746,VIP
+SAVEA,Save-a-lot Markets,285.59999799728394,VIP
+SAVEA,Save-a-lot Markets,960.0,VIP
+THECR,The Cracker Box,72.0,Regular
+THECR,The Cracker Box,183.99999618530273,Regular
+THECR,The Cracker Box,70.0,Regular
+MAISD,Maison Dewey,187.37999725341797,Regular
+MAISD,Maison Dewey,108.0,Regular
+WILMK,Wilman Kala,36.0,Regular
+WILMK,Wilman Kala,550.0,Regular
+GREAL,Great Lakes Food Market,144.0,Regular
+GREAL,Great Lakes Food Market,185.68500137329102,Regular
+PRINI,Princesa Isabel Vinhos,1200.0,Regular
+PRINI,Princesa Isabel Vinhos,1237.9000091552734,Regular
+PRINI,Princesa Isabel Vinhos,196.0,Regular
+ERNSH,Ernst Handel,3032.3998961508273,VIP
+ERNSH,Ernst Handel,1196.9999990612268,VIP
+ERNSH,Ernst Handel,451.5,VIP
+GODOS,Godos Cocina Típica,54.0,Regular
+GODOS,Godos Cocina Típica,256.5,Regular
+GODOS,Godos Cocina Típica,306.0,Regular
+REGGC,Reggiani Caseifici,600.0,Regular
+REGGC,Reggiani Caseifici,45.0,Regular
+ALFKI,Alfreds Futterkiste,503.4999996051192,Regular
+ALFKI,Alfreds Futterkiste,430.0,Regular
+FRANK,Frankenversand,436.9999905973673,VIP
+FRANK,Frankenversand,1162.799999088049,VIP
+FRANK,Frankenversand,1225.499999038875,VIP
+ROMEY,Romero y tomillo,90.0,Regular
+ROMEY,Romero y tomillo,56.0,Regular
+ROMEY,Romero y tomillo,190.0,Regular
+ROMEY,Romero y tomillo,25.0,Regular
+LINOD,LINO-Delicateses,243.17998998433353,Regular
+SANTG,Santé Gourmet,388.34999084472656,Regular
+SANTG,Santé Gourmet,234.0,Regular
+AROUT,Around the Horn,187.5,Regular
+AROUT,Around the Horn,304.0,Regular
+ERNSH,Ernst Handel,250.0,VIP
+ERNSH,Ernst Handel,6050.0,VIP
+ERNSH,Ernst Handel,450.0,VIP
+LONEP,Lonesome Pine Restaurant,760.0,Regular
+LONEP,Lonesome Pine Restaurant,625.0,Regular
+LONEP,Lonesome Pine Restaurant,190.0,Regular
+RANCH,Rancho grande,36.0,Regular
+RANCH,Rancho grande,40.0,Regular
+OTTIK,Ottilies Käseladen,632.3999955654144,Regular
+QUICK,QUICK-Stop,156.75,VIP
+QUICK,QUICK-Stop,1215.0,VIP
+QUICK,QUICK-Stop,1967.4899711608887,VIP
+QUICK,QUICK-Stop,1749.0,VIP
+QUICK,QUICK-Stop,1217.9999732971191,VIP
+HANAR,Hanari Carnes,321.9999933242798,VIP
+HANAR,Hanari Carnes,1080.0,VIP
+BSBEV,B's Beverages,120.0,Regular
+BSBEV,B's Beverages,1380.0,Regular
+EASTC,Eastern Connection,374.75999450683594,Regular
+EASTC,Eastern Connection,75.0,Regular
+EASTC,Eastern Connection,442.0499839782715,Regular
+EASTC,Eastern Connection,1075.0,Regular
+WARTH,Wartian Herkku,161.9999997317791,Regular
+WARTH,Wartian Herkku,107.99999982118607,Regular
+FRANS,Franchi S.p.A.,500.0,Regular
+FRANS,Franchi S.p.A.,530.0,Regular
+BOTTM,Bottom-Dollar Markets,101.25,Regular
+BOTTM,Bottom-Dollar Markets,776.4749879837036,Regular
+KOENE,Königlich Essen,840.0,VIP
+KOENE,Königlich Essen,1320.0,VIP
+CHOPS,Chop-suey Chinese,760.0,Regular
+CHOPS,Chop-suey Chinese,526.8000183105469,Regular
+SAVEA,Save-a-lot Markets,1425.0,VIP
+SAVEA,Save-a-lot Markets,1494.5000267028809,VIP
+SAVEA,Save-a-lot Markets,5570.5500411987305,VIP
+SAVEA,Save-a-lot Markets,4125.0,VIP
+SAVEA,Save-a-lot Markets,810.0,VIP
+SAVEA,Save-a-lot Markets,480.0,VIP
+SAVEA,Save-a-lot Markets,94.5,VIP
+SAVEA,Save-a-lot Markets,665.0,VIP
+SAVEA,Save-a-lot Markets,344.0,VIP
+WHITC,White Clover Markets,665.0,VIP
+WHITC,White Clover Markets,6587.5,VIP
+WHITC,White Clover Markets,1650.0,VIP
+RICSU,Richter Supermarkt,2066.3999485135078,Regular
+RICSU,Richter Supermarkt,1166.3999980688095,Regular
+OLDWO,Old World Delicatessen,134.99999977648258,Regular
+OLDWO,Old World Delicatessen,233.40000915527344,Regular
+OLDWO,Old World Delicatessen,171.0,Regular
+SUPRD,Suprêmes délices,180.0,VIP
+SUPRD,Suprêmes délices,1080.0,VIP
+SUPRD,Suprêmes délices,420.0,VIP
+SUPRD,Suprêmes délices,74.49999809265137,VIP
+DRACD,Drachenblut Delikatessen,42.0,Regular
+DRACD,Drachenblut Delikatessen,1650.0,Regular
+GODOS,Godos Cocina Típica,60.0,Regular
+SUPRD,Suprêmes délices,73.59999819993973,VIP
+SUPRD,Suprêmes délices,14.0,VIP
+SUPRD,Suprêmes délices,645.0,VIP
+LINOD,LINO-Delicateses,911.9999694824219,Regular
+LINOD,LINO-Delicateses,432.0,Regular
+LINOD,LINO-Delicateses,1200.0,Regular
+LINOD,LINO-Delicateses,546.0,Regular
+GREAL,Great Lakes Food Market,200.0,Regular
+CHOPS,Chop-suey Chinese,455.9999983012676,Regular
+CHOPS,Chop-suey Chinese,1317.0000457763672,Regular
+COMMI,Comércio Mineiro,291.7500114440918,Regular
+COMMI,Comércio Mineiro,114.0,Regular
+SPECD,Spécialités du monde,210.0,Regular
+WOLZA,Wolski  Zajazd,591.5999908447266,Regular
+BOTTM,Bottom-Dollar Markets,37.5,Regular
+BOTTM,Bottom-Dollar Markets,1272.0,Regular
+WANDK,Die Wandernde Kuh,721.9999994337559,Regular
+WANDK,Die Wandernde Kuh,455.99999964237213,Regular
+WANDK,Die Wandernde Kuh,307.7999997586012,Regular
+EASTC,Eastern Connection,337.5,Regular
+EASTC,Eastern Connection,480.37500858306885,Regular
+BOTTM,Bottom-Dollar Markets,525.0,Regular
+GOURL,Gourmet Lanchonetes,151.99999943375587,Regular
+GOURL,Gourmet Lanchonetes,121.5999995470047,Regular
+FOLKO,Folk och fä HB,809.9999986588955,VIP
+LAMAI,La maison d'Asie,35.99999986588955,Regular
+HANAR,Hanari Carnes,1103.9999958872795,VIP
+HANAR,Hanari Carnes,227.9999991506338,VIP
+PICCO,Piccolo und mehr,1749.999993480742,VIP
+PICCO,Piccolo und mehr,640.0,VIP
+PICCO,Piccolo und mehr,664.999997522682,VIP
+CACTU,Cactus Comidas para llevar,25.0,Regular
+CACTU,Cactus Comidas para llevar,280.0,Regular
+HILAA,HILARION-Abastos,67.5,VIP
+HILAA,HILARION-Abastos,210.0,VIP
+HILAA,HILARION-Abastos,1060.0,VIP
+HILAA,HILARION-Abastos,390.0,VIP
+EASTC,Eastern Connection,1200.0,Regular
+EASTC,Eastern Connection,840.0,Regular
+EASTC,Eastern Connection,1700.0,Regular
+NORTS,North/South,45.0,Regular
+BLAUS,Blauer See Delikatessen,30.0,Regular
+BLAUS,Blauer See Delikatessen,714.0,Regular
+BLAUS,Blauer See Delikatessen,114.0,Regular
+RICAR,Ricardo Adocicados,180.0,Regular
+RICAR,Ricardo Adocicados,468.0,Regular
+RICAR,Ricardo Adocicados,1190.0,Regular
+FRANS,Franchi S.p.A.,136.0,Regular
+FRANS,Franchi S.p.A.,130.0,Regular
+GREAL,Great Lakes Food Market,510.0,Regular
+REGGC,Reggiani Caseifici,262.3999929189682,Regular
+REGGC,Reggiani Caseifici,143.9999994635582,Regular
+HUNGO,Hungry Owl All-Night Grocers,420.0,VIP
+HUNGO,Hungry Owl All-Night Grocers,662.3999851703644,VIP
+HUNGO,Hungry Owl All-Night Grocers,260.5499892689288,VIP
+SAVEA,Save-a-lot Markets,2702.6999955251813,VIP
+SAVEA,Save-a-lot Markets,115.79999542236328,VIP
+SAVEA,Save-a-lot Markets,737.9999816119671,VIP
+SAVEA,Save-a-lot Markets,86.39999985694885,VIP
+SAVEA,Save-a-lot Markets,687.5,VIP
+LILAS,LILA-Supermercado,77.66999816894531,Regular
+LILAS,LILA-Supermercado,111.74999713897705,Regular
+WHITC,White Clover Markets,52.35000228881836,VIP
+WHITC,White Clover Markets,386.39999198913574,VIP
+WHITC,White Clover Markets,490.0,VIP
+DRACD,Drachenblut Delikatessen,86.84999656677246,Regular
+QUEEN,Queen Cozinha,310.07998744964607,VIP
+QUEEN,Queen Cozinha,1407.5999901294708,VIP
+QUEEN,Queen Cozinha,309.39999783039093,VIP
+TORTU,Tortuga Restaurante,360.0,Regular
+LEHMS,Lehmanns Marktstand,611.9999957084656,Regular
+LEHMS,Lehmanns Marktstand,322.9999977350235,Regular
+LEHMS,Lehmanns Marktstand,444.97501633465276,Regular
+LEHMS,Lehmanns Marktstand,250.0,Regular
+LILAS,LILA-Supermercado,427.4999996647239,Regular
+LILAS,LILA-Supermercado,56.999999955296516,Regular
+ERNSH,Ernst Handel,152.0,VIP
+ERNSH,Ernst Handel,385.99998474121094,VIP
+ERNSH,Ernst Handel,357.5,VIP
+ERNSH,Ernst Handel,4322.5,VIP
+PERIC,Pericles Comidas clásicas,210.0,Regular
+PERIC,Pericles Comidas clásicas,90.0,Regular
+SIMOB,Simons bistro,232.08500996507703,Regular
+RICSU,Richter Supermarkt,161.49999886751175,Regular
+RICSU,Richter Supermarkt,305.9999978542328,Regular
+RICSU,Richter Supermarkt,30.59999978542328,Regular
+BONAP,Bon app',375.0,VIP
+BONAP,Bon app',348.75,VIP
+BONAP,Bon app',68.99999856948853,VIP
+RATTC,Rattlesnake Canyon Grocery,364.7999986410141,VIP
+RATTC,Rattlesnake Canyon Grocery,40.0,VIP
+RATTC,Rattlesnake Canyon Grocery,22.0,VIP
+RATTC,Rattlesnake Canyon Grocery,24.50000001117587,VIP
+RATTC,Rattlesnake Canyon Grocery,28.499999977648258,VIP
+RATTC,Rattlesnake Canyon Grocery,71.99999988079071,VIP
+RATTC,Rattlesnake Canyon Grocery,31.0,VIP
+RATTC,Rattlesnake Canyon Grocery,72.19999994337559,VIP
+RATTC,Rattlesnake Canyon Grocery,24.0,VIP
+RATTC,Rattlesnake Canyon Grocery,22.55250001559034,VIP
+RATTC,Rattlesnake Canyon Grocery,33.853001503504814,VIP
+RATTC,Rattlesnake Canyon Grocery,77.76000007241964,VIP
+RATTC,Rattlesnake Canyon Grocery,18.0,VIP
+RATTC,Rattlesnake Canyon Grocery,32.0,VIP
+RATTC,Rattlesnake Canyon Grocery,34.19999997317791,VIP
+RATTC,Rattlesnake Canyon Grocery,28.94999885559082,VIP
+RATTC,Rattlesnake Canyon Grocery,35.280000016093254,VIP
+RATTC,Rattlesnake Canyon Grocery,14.0,VIP
+RATTC,Rattlesnake Canyon Grocery,48.0,VIP
+RATTC,Rattlesnake Canyon Grocery,63.92000009119511,VIP
+RATTC,Rattlesnake Canyon Grocery,64.50500004459172,VIP
+RATTC,Rattlesnake Canyon Grocery,17.0,VIP
+RATTC,Rattlesnake Canyon Grocery,29.700000006705523,VIP
+RATTC,Rattlesnake Canyon Grocery,31.0,VIP
+RATTC,Rattlesnake Canyon Grocery,26.0,VIP
